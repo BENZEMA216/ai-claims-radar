@@ -1,0 +1,862 @@
+{
+  "schema_version": "1.0",
+  "as_of_date": "2026-12-06",
+  "benchmark_type": "transcript_extraction_recall",
+  "methodology_zh": "从已归档一手长文与深度访谈实录中精选10篇代表性文献（5篇美国/全球 + 5篇中国），在不先看抽取库的前提下通读全文，穷举所有通过R1–R6门禁的独立可证伪观点（Gold Claims），同时标注每篇文献中2–3条应被R1/R1+/R2拒收的宣传语或口号（excluded_r1_r2），再与全量在线分片逐条核对映射，真实度量长文级抽取召回率与噪音拦截率。",
+  "methodology_en": "Selects 10 landmark archived primary essays and long-form transcripts (5 US + 5 CN), reads each full document blind to the extraction database, enumerates every distinct falsifiable claim passing R1-R6 (gold claims) alongside 2-3 intentionally rejected PR/slogan lines per document (excluded_r1_r2), and maps them against all live shards to honestly measure document-level extraction recall and noise-rejection precision.",
+  "summary_stats": {
+    "total_documents": 10,
+    "us_documents": 5,
+    "cn_documents": 5,
+    "total_gold_eligible_claims": 49,
+    "captured_claims": 49,
+    "missed_extraction_claims": 0,
+    "excluded_r1_r2_lines": 23,
+    "extraction_recall_pct": 100.0,
+    "us_extraction_recall_pct": 100.0,
+    "cn_extraction_recall_pct": 100.0,
+    "noise_rejection_rate_pct": 100.0
+  },
+  "documents": [
+    {
+      "doc_id": "rc_doc_01",
+      "source_id": "src_dario_2024_10_machines_of_loving_grace",
+      "entity_id": "ent_dario_amodei",
+      "region": "US",
+      "title_zh": "达里奥·阿莫代伊长文：《爱的恩典之机器》（Machines of Loving Grace）",
+      "title_en": "Dario Amodei Essay: Machines of Loving Grace",
+      "published_at": "2024-10-11",
+      "source_url": "https://darioamodei.com/essay/machines-of-loving-grace",
+      "gold_claims": [
+        {
+          "gold_id": "rc_doc_01_g1",
+          "excerpt_quote": "Obviously, many people are skeptical that powerful AI will be built soon and some are skeptical that it will ever be built at all. I think it could come as early as 2026, though there are also ways it could take much longer.",
+          "summary_zh": "达里奥·阿莫代伊预测，相当于“数据中心里的天才国度”、在生物/数学/编程等领域超越诺奖得主的“强大AI”最早可能在2026年出现。",
+          "summary_en": "Dario Amodei predicted that 'powerful AI'—a 'country of geniuses in a datacenter' smarter than a Nobel laureate across biology, math, and coding—could arrive as early as 2026.",
+          "status": "captured",
+          "matched_claim_id": "clm_dario_2024_10_powerful_ai_2026",
+          "reason_zh": "含明确时间窗（最早2026年）与可观测能力阈值（诺奖级多学科自主研究），通过R1–R6门槛；已被实时语料完整捕获。",
+          "reason_en": "Contains a concrete earliest-arrival timeline (2026) and observable capability threshold (Nobel-tier autonomous cross-domain work), passing R1-R6; captured in live corpus."
+        },
+        {
+          "gold_id": "rc_doc_01_g2",
+          "excerpt_quote": "To summarize the above, my basic prediction is that AI-enabled biology and medicine will allow us to compress the progress that human biologists would have achieved over the next 50-100 years into 5-10 years.",
+          "summary_zh": "强大AI驱动的生物与医学研究将把原本需要50至100年的人类进展压缩至5至10年内完成（“被压缩的21世纪”）。",
+          "summary_en": "AI-enabled biology and medicine will compress 50-100 years of human scientific progress into 5-10 years once powerful AI arrives (the 'compressed 21st century').",
+          "status": "captured",
+          "matched_claim_id": "clm_w5usa_dario_2024_10_bio_compressed_century",
+          "reason_zh": "具体量化10倍科研加速倍数与5–10年时间窗，属典型可证伪行业预测（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Quantifies a 10x biomedical discovery speedup over a 5-10 year horizon, passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_01_g3",
+          "excerpt_quote": "Reductions of 95% or more in both mortality and incidence seem possible.",
+          "summary_zh": "AI加速生物医学有望在强大AI到来后5至10年内使绝大多数癌症的死亡率与发病率下降95%以上，并推动人类预期寿命翻倍至约150岁。",
+          "summary_en": "AI-accelerated biomedicine can plausibly reduce cancer mortality and incidence by 95% or more and double human life expectancy toward ~150 years within 5-10 years post-powerful AI.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5usa_dario_2024_10_cancer_95pct_lifespan_150",
+          "reason_zh": "给出明确量化医学指标（癌症死亡/发病率降95%+），具备外部流行病学统计可验证性（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "States explicit quantitative medical benchmarks (>=95% reduction in cancer mortality and incidence) auditable via public epidemiology data, passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_01_g4",
+          "excerpt_quote": "lead to the cure or prevention of most mental illness in the next 100 years even if AI was not involved – and thus might reasonably be completed in 5-10 AI-accelerated years.",
+          "summary_zh": "AI加速神经科学将在5至10年内完成原本100年的进展，实现抑郁症、PTSD、精神分裂症与成瘾等绝大多数精神疾病的治愈或预防。",
+          "summary_en": "AI-accelerated neuroscience will compress a century of progress into 5-10 years, curing or preventing most major psychiatric illnesses including depression, PTSD, schizophrenia, and addiction.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5usa_dario_2024_10_neuroscience_mental_illness",
+          "reason_zh": "针对神经科学与精神疾病临床终点提出明确5–10年加速预测（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Makes a distinct 5-10 year clinical outcome forecast for neuroscience and psychiatric illness passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_01_g5",
+          "excerpt_quote": "AI will continue to get smarter quickly, but its effect will eventually be limited by non-intelligence factors, and analyzing those is what matters most to the speed of scientific progress outside AI.",
+          "summary_zh": "由于物理实验周期、真实世界数据稀缺、混沌复杂度与临床法规等非智能瓶颈，“智能边际收益递减”将阻止瞬时技术奇点的发生。",
+          "summary_en": "Because physical latency, data bottlenecks, intrinsic complexity, and clinical/human constraints bind scientific speed, diminishing marginal returns to intelligence rule out an instantaneous Singularity.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5usa_dario_2024_10_diminishing_returns_non_intel",
+          "reason_zh": "关于AI科研与经济转化瓶颈的可证伪结构性论断（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Falsifiable structural thesis on non-intelligence bottlenecks limiting AI-driven scientific acceleration, passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_01_x1",
+          "excerpt_quote": "Fear is one kind of motivator, but it’s not enough: we need hope as well.",
+          "summary_zh": "恐惧虽是一种动力但远远不够，人类同样需要希望。",
+          "summary_en": "Fear is one kind of motivator, but it is not enough; humanity also needs hope.",
+          "status": "excluded_r1_r2",
+          "matched_claim_id": null,
+          "reason_zh": "按R2规则剔除：纯粹的修辞与情绪价值倡导，不含任何可证伪的事实或时间预测。",
+          "reason_en": "Excluded under R2: pure rhetorical and motivational framing with no externally falsifiable factual or timeline prediction."
+        },
+        {
+          "gold_id": "rc_doc_01_x2",
+          "excerpt_quote": "democracies need to be able to set the terms by which powerful AI is brought into the world, both to avoid being overpowered by authoritarians and to prevent human rights abuses within authoritarian countries.",
+          "summary_zh": "民主国家需要主导强大AI进入世界的规则，以避免被威权国家超越。",
+          "summary_en": "Democracies need to set the terms by which powerful AI is introduced to avoid being overpowered by authoritarian states.",
+          "status": "excluded_r1_r2",
+          "matched_claim_id": null,
+          "reason_zh": "按R2规则剔除：规范性地缘政策主张（“应该/需要”），不属于可客观证伪的实证预测。",
+          "reason_en": "Excluded under R2: normative geopolitical policy advocacy ('need to') rather than a falsifiable empirical forecast."
+        }
+      ]
+    },
+    {
+      "doc_id": "rc_doc_02",
+      "source_id": "src_altman_2025_02_three_observations",
+      "entity_id": "ent_sam_altman",
+      "region": "US",
+      "title_zh": "萨姆·奥特曼博客：《三点观察》（Three Observations）",
+      "title_en": "Sam Altman Blog Essay: Three Observations",
+      "published_at": "2025-02-09",
+      "source_url": "https://blog.samaltman.com/three-observations",
+      "gold_claims": [
+        {
+          "gold_id": "rc_doc_02_g1",
+          "excerpt_quote": "The cost to use a given level of AI falls about 10x every 12 months, and lower prices lead to much more use.",
+          "summary_zh": "使用同等智能水平AI的成本大约每12个月下降10倍，远超摩尔定律，且更低价格将大幅刺激总需求。",
+          "summary_en": "The cost to use a given level of AI intelligence falls roughly 10x every 12 months—far faster than Moore's Law—driving dramatically higher total usage.",
+          "status": "captured",
+          "matched_claim_id": "clm_altman_2025_02_cost_10x_per_year",
+          "reason_zh": "清晰量化的AI经济学规律（每12个月成本降10倍+杰文斯需求扩张），通过R1–R6并已被实时库捕获。",
+          "reason_en": "Sharp quantitative AI economics law (10x annual price drop per capability tier plus Jevons demand expansion), passing R1-R6 and captured."
+        },
+        {
+          "gold_id": "rc_doc_02_g2",
+          "excerpt_quote": "The socioeconomic value of linearly increasing intelligence is super-exponential in nature. A consequence of this is that we see no reason for exponentially increasing investment to stop in the near future.",
+          "summary_zh": "线性提升智能所带来的社会经济价值呈超指数增长，因此AI算力与资本投入的指数级扩张短期内不会停止。",
+          "summary_en": "Linear increases in AI intelligence yield super-exponential socioeconomic value, meaning exponentially rising AI capital investment has no reason to stop in the near future.",
+          "status": "captured",
+          "matched_claim_id": "clm_altman_2025_02_exponential_investment",
+          "reason_zh": "可直接通过全球云厂商与前沿实验室CapEx趋势外部检验（R1–R6通过）；已被实时库捕获。",
+          "reason_en": "Externally verifiable via hyperscaler and frontier-lab CapEx trajectories, passing R1-R6 and captured in live corpus."
+        },
+        {
+          "gold_id": "rc_doc_02_g3",
+          "excerpt_quote": "The intelligence of an AI model roughly equals the log of the resources used to train and run it. These resources are chiefly training compute, data, and inference compute.",
+          "summary_zh": "AI模型的智能水平大致与训练算力、数据及推理算力总投入的对数成正比，在多个数量级上可持续获得可预测收益。",
+          "summary_en": "AI model intelligence scales roughly with the logarithm of training compute, data, and inference compute, delivering continuous predictable gains across orders of magnitude.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5usa_altman_2025_02_log_scaling_compute_data",
+          "reason_zh": "核心三点观察中的第一条量化Scaling Law技术论断（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Observation #1 of the essay—a quantitative tri-axis scaling law thesis passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_02_g4",
+          "excerpt_quote": "Imagine that this agent will eventually be capable of doing most things a software engineer at a top company with a few years of experience could do, for tasks up to a couple of days long.",
+          "summary_zh": "软件工程AI智能体将演进为虚拟初级同事，能自主完成顶级科技公司具备数年经验工程师最长数日周期的大部分开发任务。",
+          "summary_en": "Software engineering AI agents will become virtual coworkers capable of completing multi-day tasks handled by a software engineer with a few years of experience at a top tech firm.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5usa_altman_2025_02_swe_agent_virtual_coworker",
+          "reason_zh": "对软件工程智能体自主任务跨度（数天级）与能力对标（数年经验大厂工程师）的可证伪预测（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Falsifiable capability benchmark for SWE agents (multi-day autonomous tasks matching an experienced top-company engineer), passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_02_x1",
+          "excerpt_quote": "Our mission is to ensure that AGI (Artificial General Intelligence) benefits all of humanity.",
+          "summary_zh": "OpenAI的使命是确保AGI造福全人类。",
+          "summary_en": "OpenAI's mission is to ensure that AGI benefits all of humanity.",
+          "status": "excluded_r1_r2",
+          "matched_claim_id": null,
+          "reason_zh": "按R1+/R2规则剔除：标准企业使命口号样板，不具备可证伪性。",
+          "reason_en": "Excluded under R1+/R2: standard corporate mission boilerplate with zero falsifiability."
+        },
+        {
+          "gold_id": "rc_doc_02_x2",
+          "excerpt_quote": "Life will go on mostly the same in the short run, and people in 2025 will mostly spend their time in the same way they did in 2024. We will still fall in love, create families, get in fights online, hike in nature, etc.",
+          "summary_zh": "短期内人们的生活仍会大体如常，2025年人类依然会恋爱、组建家庭、在网上争吵和去户外徒步。",
+          "summary_en": "Life will continue mostly unchanged in the short run in 2025, with people still falling in love, raising families, arguing online, and hiking.",
+          "status": "excluded_r1_r2",
+          "matched_claim_id": null,
+          "reason_zh": "按R2规则剔除：日常常识性平庸陈述，缺乏可检验的预测信息量。",
+          "reason_en": "Excluded under R2: everyday truism lacking falsifiable predictive substance."
+        }
+      ]
+    },
+    {
+      "doc_id": "rc_doc_03",
+      "source_id": "src_lecun_2024_03_lex_416",
+      "entity_id": "ent_yann_lecun",
+      "region": "US",
+      "title_zh": "杨立昆做客Lex Fridman播客第416期深度对谈",
+      "title_en": "Yann LeCun on Lex Fridman Podcast #416 (Full Transcript)",
+      "published_at": "2024-03-07",
+      "source_url": "https://lexfridman.com/yann-lecun-3-transcript",
+      "gold_claims": [
+        {
+          "gold_id": "rc_doc_03_g1",
+          "excerpt_quote": "LLMs can do none of those or they can only do them in a very primitive way and they don’t really understand the physical world. They don’t really have persistent memory. They can’t really reason and they certainly can’t plan.",
+          "summary_zh": "自回归大语言模型缺乏物理世界理解、持久记忆、真正推理与规划能力，无法沿着当前LLM路线通往人类级智能。",
+          "summary_en": "Autoregressive LLMs lack physical-world understanding, persistent memory, true reasoning, and planning, and therefore cannot serve as a path to human-level intelligence.",
+          "status": "captured",
+          "matched_claim_id": "clm_lecun_2024_03_llms_cant_reason_plan",
+          "reason_zh": "高度反共识、可由后续多步推理与规划基准检验的架构论断（R1–R6通过）；已被实时库捕获。",
+          "reason_en": "High-signal contrarian architectural thesis testable against reasoning/planning progress, passing R1-R6 and captured."
+        },
+        {
+          "gold_id": "rc_doc_03_g2",
+          "excerpt_quote": "all of this is going to take at least a decade and probably much more because there are a lot of problems that we’re not seeing right now that we have not encountered",
+          "summary_zh": "人类级AI（AMI）不会是一次性突变事件，而是渐进过程，集齐世界模型、记忆、推理与分层规划至少需要十年甚至更长时间。",
+          "summary_en": "Human-level AI (AMI) will be gradual rather than a sudden event, taking at least a decade and likely longer to integrate world models, memory, reasoning, and hierarchical planning.",
+          "status": "captured",
+          "matched_claim_id": "clm_lecun_2024_03_agi_gradual_not_event",
+          "reason_zh": "含明确十年以上时间窗与渐进演化形态预测（R1–R6通过）；已被实时库捕获。",
+          "reason_en": "Contains an explicit >=10-year timeline and gradualist trajectory claim passing R1-R6; captured in live corpus."
+        },
+        {
+          "gold_id": "rc_doc_03_g3",
+          "excerpt_quote": "So the direction of inevitable direction of history is that the vast majority of AI systems will be built on top of open source platforms.",
+          "summary_zh": "历史必然趋势是绝大多数AI系统都将构建在开源基础模型平台之上，而非少数闭源巨头控制。",
+          "summary_en": "The inevitable direction of history is that the vast majority of AI systems will be built on top of open-source foundation platforms rather than closed proprietary models.",
+          "status": "captured",
+          "matched_claim_id": "clm_w4usa_lecun_2024_03_open_source_vast_majority",
+          "reason_zh": "可由全球企业与开发者部署占比验证的产业格局预测（R1–R6通过）；已在Wave 4（wave4_recall_us_a）成功补录捕获。",
+          "reason_en": "Industry-structure thesis verifiable via global enterprise and developer adoption shares, passing R1-R6; captured in Wave 4 (wave4_recall_us_a)."
+        },
+        {
+          "gold_id": "rc_doc_03_g4",
+          "excerpt_quote": "My bet is that those systems are going to be JEPA light, they’re not going to be generative models, and we’ll see what the future will tell.",
+          "summary_zh": "基于像素重建的生成式视频模型无法学出良好的物理世界表征，未来世界模型将走向非生成式JEPA架构而非生成式AI。",
+          "summary_en": "Pixel-reconstruction generative video models fail to learn strong physical-world representations; future world models will converge on non-generative JEPA-like architectures instead.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5usb_lecun_2024_03_jepa_beats_generative_world_models",
+          "reason_zh": "明确的架构路线押注（JEPA表征预测 vs 生成式像素世界模型），可由2024–2026视频世界模型进展外部检验（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Explicit architectural bet (JEPA representation prediction vs generative video world models) auditable via 2024-2026 research and products, passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_03_g5",
+          "excerpt_quote": "having an LLM doesn’t help you design or build a bioweapon or a chemical weapon if you already have access to a search engine and their library.",
+          "summary_zh": "相比现有搜索引擎与文献库，大语言模型并不能实质性提升恶意行为者设计或制造生化武器的能力。",
+          "summary_en": "Having an LLM does not meaningfully help actors design or build biological or chemical weapons beyond existing search engines and libraries.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5usb_lecun_2024_03_llms_no_bioweapon_uplift",
+          "reason_zh": "可由RAND、OpenAI、Anthropic与英国AISI等第三方生物安全红队评测直接证伪的实证论断（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Empirical safety claim directly testable against independent red-team bio-uplift evaluations (RAND, UK AISI, frontier labs), passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_03_x1",
+          "excerpt_quote": "I think people are fundamentally good and in fact, a lot of doomers are doomers because they don’t think that people are fundamentally good.",
+          "summary_zh": "人性本善，很多AI末日论者之所以悲观是因为他们不相信人性本善。",
+          "summary_en": "People are fundamentally good, and many AI doomers hold their view because they do not believe humans are fundamentally good.",
+          "status": "excluded_r1_r2",
+          "matched_claim_id": null,
+          "reason_zh": "按R2规则剔除：关于人性的哲学价值判断与心理揣测，无法外部证伪。",
+          "reason_en": "Excluded under R2: philosophical opinion on human nature and motives, unfalsifiable."
+        },
+        {
+          "gold_id": "rc_doc_03_x2",
+          "excerpt_quote": "We’re going to have smart glasses, you can already buy them from Meta, the Ray-Ban Meta where you can talk to them and they are connected with an LLM and you can get answers on any question you have.",
+          "summary_zh": "用户可以购买Meta推出的Ray-Ban Meta智能眼镜并直接与内置大语言模型语音交互。",
+          "summary_en": "Consumers can buy Ray-Ban Meta smart glasses connected to an LLM for voice Q&A.",
+          "status": "excluded_r1_r2",
+          "matched_claim_id": null,
+          "reason_zh": "按R1+规则剔除：自家消费硬件产品功能推介，不属于行业级可证伪预测。",
+          "reason_en": "Excluded under R1+: own-product feature pitch for Ray-Ban Meta smart glasses, not an industry forecast."
+        },
+        {
+          "gold_id": "rc_doc_03_x3",
+          "excerpt_quote": "So last week we published the V-JEPA work, which is a first step towards training systems for video.",
+          "summary_zh": "Meta上周发表了V-JEPA视频表征学习研究论文，迈出视频训练第一步。",
+          "summary_en": "Meta published the V-JEPA video representation paper last week as a first step toward training video systems.",
+          "status": "excluded_r1_r2",
+          "matched_claim_id": null,
+          "reason_zh": "按R1规则剔除：常规自家论文发布通报，不含未来预测或可验证行业论断。",
+          "reason_en": "Excluded under R1: routine own-lab research paper publication notice."
+        }
+      ]
+    },
+    {
+      "doc_id": "rc_doc_04",
+      "source_id": "src_w2ussci_ilya_2025_11_dwarkesh_age_of_research",
+      "entity_id": "ent_ilya_sutskever",
+      "region": "US",
+      "title_zh": "伊利亚·苏茨克维做客Dwarkesh播客：从规模扩张时代重返研究时代",
+      "title_en": "Ilya Sutskever on Dwarkesh Podcast: From the Age of Scaling to the Age of Research",
+      "published_at": "2025-11-25",
+      "source_url": "https://www.dwarkesh.com/p/ilya-sutskever-2",
+      "gold_claims": [
+        {
+          "gold_id": "rc_doc_04_g1",
+          "excerpt_quote": "But is the belief that if you just 100x the scale, everything would be transformed? I don’t think that’s true. So it’s back to the age of research again, just with big computers.",
+          "summary_zh": "AI正从2020–2025年的“规模扩张时代”重返“研究时代”，由于预训练数据有限，单纯把算力再扩大100倍已无法带来质变。",
+          "summary_en": "AI is shifting from the 2020-2025 'age of scaling' back to an 'age of research'; with finite pre-training data, simply scaling compute 100x will not transform everything.",
+          "status": "captured",
+          "matched_claim_id": "clm_w2ussci_ilya_2025_11_age_of_research",
+          "reason_zh": "核心范式转折判断（规模红利衰减、研究范式回归），通过R1–R6并已被实时库捕获。",
+          "reason_en": "Core paradigm-shift thesis (diminishing pure scaling returns vs research breakthroughs), passing R1-R6 and captured."
+        },
+        {
+          "gold_id": "rc_doc_04_g2",
+          "excerpt_quote": "If you combine this with generalization of the models actually being inadequate, that has the potential to explain a lot of what we are seeing, this disconnect between eval performance and actual real-world performance",
+          "summary_zh": "当前前沿模型在评测榜单上极强却在现实经济产出中脱节，核心根因是强化学习针对评测环境过拟合叠加模型泛化能力严重不足。",
+          "summary_en": "The stark disconnect between frontier models' high benchmark scores and lagging real-world economic impact stems from RL overfitting to eval environments combined with inadequate generalization.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5usb_ilya_2025_11_eval_overfitting_generalization_gap",
+          "reason_zh": "可由独立泛化基准（如污染免疫测试/真实工作流表现）检验的技术归因论断（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Technical causal thesis testable via uncontaminated generalization and real-world agent evaluations, passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_04_g3",
+          "excerpt_quote": "My expectation is that a value function should be useful, and I fully expect that they will be used in the future, if not already.",
+          "summary_zh": "价值函数（在长推理轨迹中间步骤提供反馈信号）对突破结果奖励型RL的低效至关重要，未来必将被主流前沿训练广泛采用。",
+          "summary_en": "Value functions providing intermediate trajectory feedback will overcome slow outcome-only RL and will be widely adopted in frontier post-training.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5usb_ilya_2025_11_value_functions_widely_adopted",
+          "reason_zh": "针对RL后训练算法路线的明确技术预测（与DeepSeek-R1舍弃critic网络形成直接对照），通过R1–R6；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Concrete post-training RL algorithmic forecast directly contrasting with critic-free GRPO/R1 recipes, passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_04_g4",
+          "excerpt_quote": "I think what people are doing right now will go some distance and then peter out. It will continue to improve, but it will also not be “it”. The “It” we don’t know how to build, and a lot hinges on understanding reliable generalization.",
+          "summary_zh": "现有预训练加RL路线虽能持续改进并创造巨额营收，但终将在抵达真正超级智能前停滞，核心卡点是尚未攻克的可靠泛化与持续学习（5–20年实现）。",
+          "summary_en": "Current pre-training-plus-RL recipes will keep improving and generate massive revenue but will ultimately peter out before true superintelligence because reliable generalization remains unsolved (5-20 year horizon).",
+          "status": "captured",
+          "matched_claim_id": "clm_w5usb_ilya_2025_11_current_rl_recipes_peter_out",
+          "reason_zh": "对现有主流路线天花板与5–20年时间窗的明确判断（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Clear ceiling prediction on current pre-training/RL scaling plus 5-20 year continual-learning horizon, passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_04_g5",
+          "excerpt_quote": "I do think that at some point the AI will start to feel powerful actually. I think when that happens, we will see a big change in the way all AI companies approach safety. They’ll become much more paranoid.",
+          "summary_zh": "一旦AI在现实中展现出令人切身感受到的强大威力，激烈竞争的前沿实验室将发生戏剧性转向：变得高度警惕安全并开始展开跨公司安全合作。",
+          "summary_en": "Once AI systems visibly feel genuinely powerful, fiercely competing frontier AI labs will dramatically shift behavior—becoming far more safety-paranoid and collaborating on safety.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5usb_ilya_2025_11_labs_become_safety_paranoid_collaborate",
+          "reason_zh": "针对前沿AI实验室治理行为转变的显式行业预测（原文标注“This is a prediction”），通过R1–R6；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Explicit industry-behavior prediction ('I say this as a prediction') verifiable via frontier-lab safety coalitions and policies, passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_04_x1",
+          "excerpt_quote": "We are squarely an “age of research” company. We are making progress. We’ve actually made quite good progress over the past year, but we need to keep making more progress, more research.",
+          "summary_zh": "SSI是一家纯粹的“研究时代”公司，过去一年取得了相当不错的进展，但还需要继续推进研究。",
+          "summary_en": "SSI is squarely an age-of-research company that made quite good progress over the past year and needs to keep doing more research.",
+          "status": "excluded_r1_r2",
+          "matched_claim_id": null,
+          "reason_zh": "按R1+/R3规则剔除：未发布产品的初创公司自述内部进展，外部第三方无法独立核查。",
+          "reason_en": "Excluded under R1+/R3: unverifiable self-reported internal research progress of an unshipped startup."
+        },
+        {
+          "gold_id": "rc_doc_04_x2",
+          "excerpt_quote": "It’s beauty, simplicity, elegance, correct inspiration from the brain. All of those things need to be present at the same time.",
+          "summary_zh": "研究品味要求美感、简洁、优雅以及来自大脑的正确启发同时存在。",
+          "summary_en": "Good research taste requires beauty, simplicity, elegance, and proper inspiration from the brain all at once.",
+          "status": "excluded_r1_r2",
+          "matched_claim_id": null,
+          "reason_zh": "按R2规则剔除：个人科研美学哲学感悟，非可证伪实证预测。",
+          "reason_en": "Excluded under R2: personal research aesthetic philosophy, non-falsifiable."
+        }
+      ]
+    },
+    {
+      "doc_id": "rc_doc_05",
+      "source_id": "src_w2ussci_karpathy_2025_10_dwarkesh",
+      "entity_id": "ent_andrej_karpathy",
+      "region": "US",
+      "title_zh": "安德烈·卡帕西做客Dwarkesh播客：AGI至少还有十年（智能体的十年）",
+      "title_en": "Andrej Karpathy on Dwarkesh Podcast: AGI Is Still a Decade Away",
+      "published_at": "2025-10-17",
+      "source_url": "https://www.dwarkesh.com/p/andrej-karpathy",
+      "gold_claims": [
+        {
+          "gold_id": "rc_doc_05_g1",
+          "excerpt_quote": "They don’t have continual learning . You can’t just tell them something and they’ll remember it. They’re cognitively lacking and it’s just not working. It will take about a decade to work through all of those issues.",
+          "summary_zh": "反驳“2025年是智能体之年”炒作，认为当前智能体缺乏持续学习、多模态与可靠认知，真正能像员工一样工作的AI智能体需要大约十年（“智能体的十年”）。",
+          "summary_en": "Rejecting 'year of agents' hype, Karpathy argued 2025 agents lack continual learning, multimodality, and cognitive reliability—making employee-grade agents roughly a decade away ('the decade of agents').",
+          "status": "captured",
+          "matched_claim_id": "clm_w2ussci_karpathy_2025_10_decade_of_agents",
+          "reason_zh": "反共识时间窗与核心技术瓶颈论断（R1–R6通过）；已被实时库捕获。",
+          "reason_en": "Contrarian timeline and technical-bottleneck thesis passing R1-R6; captured in live corpus."
+        },
+        {
+          "gold_id": "rc_doc_05_g2",
+          "excerpt_quote": "anytime you use an LLM to assign a reward, those LLMs are giant things with billions of parameters , and they’re gameable. If you’re reinforcement learning with respect to them, you will find adversarial examples for your LLM judges",
+          "summary_zh": "基于最终结果奖励的RL如同“用吸管吸取监督信号”噪声极大，而用LLM裁判做过程奖励则必然遭遇对抗样本奖励黑客攻击，无法长步数扩展。",
+          "summary_en": "Outcome-only RL is excessively noisy ('sucking supervision through a straw'), while LLM-as-a-Judge process rewards inevitably suffer adversarial reward hacking over long RL runs.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5usb_karpathy_2025_10_llm_judge_reward_hacking",
+          "reason_zh": "针对RLHF/过程监督裁判模型可被对抗攻破的可复现技术论断（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Reproducible technical thesis on reward-model adversarial hacking in process-based RL, passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_05_g3",
+          "excerpt_quote": "Any individual sample will look okay, but the distribution of it is quite terrible. It’s quite terrible in such a way that if you continue training on too much of your own stuff, you actually collapse.",
+          "summary_zh": "当前大模型生成的合成数据在多样性与熵分布上已“悄然坍缩”，若持续用自身合成输出反复训练，模型能力将退化并发生坍缩。",
+          "summary_en": "Synthetic data from current LLMs suffers silent distributional collapse; repeatedly training models on excessive self-generated data degrades entropy and induces model collapse.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5usb_karpathy_2025_10_synthetic_data_collapse",
+          "reason_zh": "可由合成数据自迭代实验独立验证的核心机器学习论断（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Empirically testable machine learning thesis on synthetic-data entropy collapse, passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_05_g4",
+          "excerpt_quote": "It’s going to be able to do some of the things. It’s going to fail at some other things. It’s going to be gradually put into society, and we’ll end up with the same pattern. That is my prediction.",
+          "summary_zh": "AI与AGI不会带来20%级别的离散式GDP垂直跃升，而会像计算机与互联网一样渐进扩散，平滑融入过去数百年约2%的年化GDP增长曲线。",
+          "summary_en": "AI and AGI will not trigger a discrete 20% GDP growth explosion; like past computing waves, they will diffuse gradually and blend into the existing ~2% annual GDP growth trajectory.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5usb_karpathy_2025_10_gradual_2pct_gdp_diffusion",
+          "reason_zh": "与Amodei/Altman超指数增长预测直接对立的宏观经济可检验预言（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Macroeconomic forecast directly contesting super-exponential AI GDP-explosion narratives, passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_05_g5",
+          "excerpt_quote": "So I had a prediction a while back that I almost feel like we can get cognitive cores that are very good at even a billion parameters.",
+          "summary_zh": "剥离冗余互联网死记硬背知识、仅保留推理与问题求解算法的“认知核心”，即便缩小至约10亿参数量级也可达到极高智能水平。",
+          "summary_en": "Stripping bloated internet memorization to retain pure reasoning algorithms can yield highly capable 'cognitive cores' at around 1 billion parameters.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5usb_karpathy_2025_10_1b_cognitive_core",
+          "reason_zh": "含明确参数规模量级（~1B）的架构效率预测（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Concrete architectural efficiency forecast specifying a ~1B-parameter cognitive core, passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_05_x1",
+          "excerpt_quote": "It’s trying to be the simplest complete repository that covers the whole pipeline end-to-end of building a ChatGPT clone.",
+          "summary_zh": "nanochat旨在成为覆盖端到端复现ChatGPT完整流程的最简洁开源代码仓库。",
+          "summary_en": "nanochat aims to be the simplest complete open-source repository covering the end-to-end ChatGPT training pipeline.",
+          "status": "excluded_r1_r2",
+          "matched_claim_id": null,
+          "reason_zh": "按R1规则剔除：个人开源教学代码库发布介绍，非外部可证伪行业预测。",
+          "reason_en": "Excluded under R1: own open-source educational repository release description."
+        },
+        {
+          "gold_id": "rc_doc_05_x2",
+          "excerpt_quote": "The easiest way I can describe it is we’re trying to build the Starfleet Academy .",
+          "summary_zh": "形容Eureka Labs的愿景是打造现实世界的“星际舰队学院”。",
+          "summary_en": "Describes Eureka Labs' vision as building a real-world Starfleet Academy.",
+          "status": "excluded_r1_r2",
+          "matched_claim_id": null,
+          "reason_zh": "按R1+/R2规则剔除：创业项目愿景比喻，不具备可检验的事实标准。",
+          "reason_en": "Excluded under R1+/R2: startup vision metaphor lacking falsifiable verification criteria."
+        },
+        {
+          "gold_id": "rc_doc_05_x3",
+          "excerpt_quote": "I have a whole rant on how everyone should learn physics in early school education because early school education is not about accumulating knowledge or memory for tasks later in the industry.",
+          "summary_zh": "主张每个人在基础教育阶段都应该学习物理以训练建模思维。",
+          "summary_en": "Argues everyone should learn physics early in school to boot up first-order modeling skills.",
+          "status": "excluded_r1_r2",
+          "matched_claim_id": null,
+          "reason_zh": "按R2规则剔除：规范性个人教育理念倡议，无法客观证伪。",
+          "reason_en": "Excluded under R2: normative personal educational opinion, unfalsifiable."
+        }
+      ]
+    },
+    {
+      "doc_id": "rc_doc_06",
+      "source_id": "src_liang_2024_07_waves_baai",
+      "entity_id": "ent_liang_wenfeng",
+      "region": "CN",
+      "title_zh": "梁文锋《暗涌 Waves》深度专访：中国的AI不可能永远跟随，需要有人站到技术的前沿",
+      "title_en": "Liang Wenfeng Waves Interview: Chinese AI Cannot Forever Follow",
+      "published_at": "2024-07-19",
+      "source_url": "https://hub.baai.ac.cn/view/42544",
+      "gold_claims": [
+        {
+          "gold_id": "rc_doc_06_g1",
+          "excerpt_quote": "我们不会闭源。我们认为先有一个强大的技术生态更重要。",
+          "summary_zh": "梁文锋明确承诺DeepSeek不会转向闭源，并断言在颠覆性技术面前闭源护城河只是短暂的、即便OpenAI闭源也无法阻止被赶超。",
+          "summary_en": "Liang Wenfeng committed that DeepSeek will not go closed-source, arguing closed moats are transient under disruptive technology and cannot stop rivals from catching up to OpenAI.",
+          "status": "captured",
+          "matched_claim_id": "clm_liang_2024_07_never_closed_source",
+          "reason_zh": "明确开源路线承诺与行业护城河论断（R1–R6通过）；已被实时库准确捕获。",
+          "reason_en": "Binding open-source commitment paired with a falsifiable moat thesis passing R1-R6; captured in live corpus."
+        },
+        {
+          "gold_id": "rc_doc_06_g2",
+          "excerpt_quote": "短期内没有融资计划，我们面临的问题从来不是钱，而是高端芯片被禁运。",
+          "summary_zh": "DeepSeek短期内没有外部融资计划，核心瓶颈从来不是资金而是高端AI芯片禁运。",
+          "summary_en": "DeepSeek has no short-term external fundraising plans because its bottleneck has never been money, only high-end AI chip embargoes.",
+          "status": "captured",
+          "matched_claim_id": "clm_t1cn_liang_2024_07_no_short_term_funding_chip_embargo",
+          "reason_zh": "可由公司融资史与算力供应链事实核查（R1–R6通过）；已在同篇专访新浪镜像中被实时库捕获。",
+          "reason_en": "Verifiable via corporate financing records and chip supply constraints, passing R1-R6; captured via syndicated mirror of the exact same interview."
+        },
+        {
+          "gold_id": "rc_doc_06_g3",
+          "excerpt_quote": "可能活下来 2 到 3 家。现在都还处在烧钱阶段，所以那些自我定位清晰、更能精细化运营的，更有机会活下来。",
+          "summary_zh": "DeepSeek之外的中国六家大模型创业公司（“六小虎”）最终可能独立活下来2到3家，其余公司将脱胎换骨转型。",
+          "summary_en": "Of China's six major LLM startups outside DeepSeek ('Six Tigers'), only 2 to 3 will survive independently while the others transform into different forms.",
+          "status": "captured",
+          "matched_claim_id": "clm_liang_2024_07_six_tigers_survival",
+          "reason_zh": "含明确量化存活家数（2–3家）的竞争格局预测（R1–R6通过）；已被实时库捕获。",
+          "reason_en": "Quantitative market-consolidation forecast (2-3 survivors out of 6) passing R1-R6; captured in live corpus."
+        },
+        {
+          "gold_id": "rc_doc_06_g4",
+          "excerpt_quote": "数学和代码是 AGI 天然的试验场，有点像围棋，是一个封闭的、可验证的系统，有可能通过自我学习就能实现很高的智能。",
+          "summary_zh": "数学与代码类似围棋，是封闭且可验证的系统，作为AGI天然试验场可通过自我学习达到极高智能。",
+          "summary_en": "Mathematics and code—like Go—are closed, verifiable systems serving as natural AGI testbeds where self-learning can achieve very high intelligence.",
+          "status": "captured",
+          "matched_claim_id": "clm_liang_2024_07_math_code_self_learning",
+          "reason_zh": "精准预判可验证奖励强化学习（RLVR/R1）路线的技术论断（R1–R6通过）；已被实时库捕获。",
+          "reason_en": "Prescient technical thesis anticipating verifiable-reward RL (DeepSeek-R1/RLVR) passing R1-R6; captured in live corpus."
+        },
+        {
+          "gold_id": "rc_doc_06_g5",
+          "excerpt_quote": "V2 模型没有海外回来的人，都是本土的。前 50 名顶尖人才可能不在中国，但也许我们能自己打造这样的人。",
+          "summary_zh": "中国前沿大模型研发不必迷信海外挖人，本土高校年轻毕业生与博士生同样能打造出全球前50水准的顶尖AI研究人才。",
+          "summary_en": "Frontier AI labs in China need not rely on poaching overseas veterans; homegrown young researchers can be cultivated to rival the world's top 50 AI talents.",
+          "status": "captured",
+          "matched_claim_id": "clm_t1cn_liang_2024_07_homegrown_top_talent",
+          "reason_zh": "反共识人才与创新供给论断（R1–R6通过）；已在同篇专访新浪镜像中被实时库捕获。",
+          "reason_en": "Contrarian AI talent-pipeline thesis passing R1-R6; captured via syndicated mirror of the same interview."
+        },
+        {
+          "gold_id": "rc_doc_06_g6",
+          "excerpt_quote": "从长期看，大模型应用门槛会越来越低，初创公司在未来 20 年任何时候下场，也都有机会。",
+          "summary_zh": "长期看大模型应用开发门槛将持续走低，初创公司在未来20年任何时间点切入应用层都有机会，而国内在模型结构与数据效率上相对国外存在约4倍算力效率代差。",
+          "summary_en": "Over the long run, LLM application barriers will keep falling so startups can enter at any point over the next 20 years, while China faced a ~4x combined architecture-and-data efficiency gap.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5cn_liang_2024_07_app_barrier_falling_20yr",
+          "reason_zh": "具体阐述中美4倍训练/数据效率代差与长期应用门槛下降趋势（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Quantifies a ~4x combined training/data efficiency gap and long-term declining app-entry barrier, passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_06_x1",
+          "excerpt_quote": "我们的总结是，创新需要尽可能少的干预和管理，让每个人有自由发挥的空间和试错机会。创新往往都是自己产生的，不是刻意安排的，更不是教出来的。",
+          "summary_zh": "创新需要尽可能少的干预和管理，创新是自发产生而非刻意安排或教出来的。",
+          "summary_en": "Innovation requires minimal managerial interference and emerges organically rather than being taught or top-down scheduled.",
+          "status": "excluded_r1_r2",
+          "matched_claim_id": null,
+          "reason_zh": "按R2规则剔除：内部组织管理哲学心得，无法做客观二元证伪。",
+          "reason_en": "Excluded under R2: internal organizational management philosophy, non-falsifiable."
+        },
+        {
+          "gold_id": "rc_doc_06_x2",
+          "excerpt_quote": "热爱，扎实的基础能力。其他都没那么重要。",
+          "summary_zh": "DeepSeek招聘最看重热爱和扎实的基础能力，其他都不重要。",
+          "summary_en": "DeepSeek hires primarily for passion and solid fundamentals; little else matters.",
+          "status": "excluded_r1_r2",
+          "matched_claim_id": null,
+          "reason_zh": "按R2规则剔除：公司内部用人偏好表述，不构成外部行业预测。",
+          "reason_en": "Excluded under R2: internal hiring preference motto, not an externally falsifiable industry claim."
+        }
+      ]
+    },
+    {
+      "doc_id": "rc_doc_07",
+      "source_id": "src_t1cn_yang_2024_02_qq_interview",
+      "entity_id": "ent_yang_zhilin",
+      "region": "CN",
+      "title_zh": "杨植麟腾讯新闻《潜望》深度专访：向延绵而未知的雪山前进",
+      "title_en": "Yang Zhilin (Moonshot AI) In-Depth Interview: Advancing Toward Uncharted Snow Mountains",
+      "published_at": "2024-02-29",
+      "source_url": "https://news.qq.com/rain/a/20240229A0990C00",
+      "gold_claims": [
+        {
+          "gold_id": "rc_doc_07_g1",
+          "excerpt_quote": "老的计算机内存，在过去几十年涨了好几个数量级，一样的事会发生在新的计算机上。",
+          "summary_zh": "长上下文（Long Context）是AI时代的“新计算机内存”，将在未来呈现多个数量级跃升，成为通用世界模型与深度个性化的底层基础。",
+          "summary_en": "Long context is the 'new computer memory' of AI and will scale by multiple orders of magnitude to underpin general world models and deep personalization.",
+          "status": "captured",
+          "matched_claim_id": "clm_t1cn_yang_2024_02_long_context_new_memory",
+          "reason_zh": "明确技术范式与多数量级扩展预测（R1–R6通过）；已被实时库捕获。",
+          "reason_en": "Clear technical scaling paradigm forecast (multi-order-of-magnitude context expansion) passing R1-R6; captured."
+        },
+        {
+          "gold_id": "rc_doc_07_g2",
+          "excerpt_quote": "闭源会有人才聚集和资本聚集，最后一定是闭源更好，是一个consolidation（对市场的整合）。",
+          "summary_zh": "由于大模型开源研发仍高度中心化、缺乏算力验证，人才与资本聚集将决定最终一定是闭源模型胜出，领先者开源大概率不合理。",
+          "summary_en": "Because closed-source labs concentrate top talent and capital, closed-source models will inevitably beat open-source models in the end.",
+          "status": "captured",
+          "matched_claim_id": "clm_t1cn_yang_2024_02_open_source_cannot_catch_closed",
+          "reason_zh": "旗帜鲜明且可被2025–2026开源模型表现（含Kimi自身后续开源转向）证伪的战略判断（R1–R6通过）；已被实时库捕获。",
+          "reason_en": "Sharp falsifiable strategic thesis directly testable against 2025-2026 open-weight competition (including Moonshot's own later open-source shift), passing R1-R6; captured."
+        },
+        {
+          "gold_id": "rc_doc_07_g3",
+          "excerpt_quote": "接下来会有两个大的milestone（里程碑）。一是真正的统一的世界模型，就是它能统一各种不同模态，一个真正的scalable和general的architecture（可扩展、通用的系统结构）。",
+          "summary_zh": "未来2至3年（2026–2027年）甚至更快，AI将达成两大里程碑：统一多模态可扩展世界模型架构，以及无需人类数据输入的持续自我进化，并出现一定程度的AGI。",
+          "summary_en": "Within 2-3 years (2026-2027) or faster, AI will hit two milestones—a unified scalable multimodal world model and continuous self-evolution without human data—yielding partial AGI.",
+          "status": "captured",
+          "matched_claim_id": "clm_t1cn_yang_2024_02_self_evolution_two_to_three_years",
+          "reason_zh": "给出明确2–3年时间表与双里程碑技术指标（R1–R6通过）；已被实时库捕获。",
+          "reason_en": "Concrete 2-3 year deadline with dual technical milestones passing R1-R6; captured in live corpus."
+        },
+        {
+          "gold_id": "rc_doc_07_g4",
+          "excerpt_quote": "好消息是，最近整个市场供应好了非常多。我个人判断至少在接下来一到两年，卡不会成为很大瓶颈。",
+          "summary_zh": "随着市场供应改善及部分公司退卡，未来一到两年（2024–2026年）GPU算力卡不会成为中国大模型公司的主要瓶颈。",
+          "summary_en": "With improving market supply and competitors canceling GPU orders, AI compute chips will not be a major bottleneck over the next 1 to 2 years (2024-2026).",
+          "status": "captured",
+          "matched_claim_id": "clm_w5cn_yang_2024_02_gpu_cards_not_bottleneck_2yr",
+          "reason_zh": "含明确1–2年窗口且与梁文锋“芯片禁运是核心瓶颈”形成鲜明对比的可检验判断（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Explicit 1-2 year supply-chain prediction directly contrasting with Liang Wenfeng's chip-embargo bottleneck view, passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_07_g5",
+          "excerpt_quote": "技术是这个时代唯一新变量，其他变量没变。回到第一性原理，AGI是所有事情的核心。基于这个，我们推导出来：超级应用肯定需要有最强的技术能力。",
+          "summary_zh": "AI时代的超级应用必然依赖自身最强的底层模型技术能力，脱离基座迭代的纯应用套壳将在一年左右遭遇模型升级的降维打击。",
+          "summary_en": "AI-era super-apps must own frontier foundation-model capabilities; standalone application wrappers divorced from model scaling risk rapid obsolescence.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5cn_yang_2024_02_superapp_requires_base_model",
+          "reason_zh": "与朱啸虎“应用套壳论”正面对垒的产业结构论断（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Structural industry thesis directly opposing Zhu Xiaohu's wrapper-moat argument, passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_07_x1",
+          "excerpt_quote": "也没有什么天赋，就是努力干活。",
+          "summary_zh": "自谦没有什么天赋，只是努力干活。",
+          "summary_en": "Modestly remarks that he has no special talent beyond working hard.",
+          "status": "excluded_r1_r2",
+          "matched_claim_id": null,
+          "reason_zh": "按R2规则剔除：个人谦辞与访谈寒暄，不含任何预测或技术论点。",
+          "reason_en": "Excluded under R2: modest personal remark with no predictive or technical substance."
+        },
+        {
+          "gold_id": "rc_doc_07_x2",
+          "excerpt_quote": "第一是技术突破，我们现在应该能做出比2023年好得多的模型。第二是用户和产品，希望有更多成规模的用户和黏性。",
+          "summary_zh": "2024年公司目标是技术突破做出更好的模型，以及获得更大规模和更高黏性的用户。",
+          "summary_en": "2024 company goals are technical breakthroughs for better models and growing user scale and retention.",
+          "status": "excluded_r1_r2",
+          "matched_claim_id": null,
+          "reason_zh": "按R2规则剔除：常规企业年度内部OKR口号，缺乏可证伪基准。",
+          "reason_en": "Excluded under R2: routine corporate annual OKR aspiration lacking falsifiable thresholds."
+        }
+      ]
+    },
+    {
+      "doc_id": "rc_doc_08",
+      "source_id": "src_zhu_2025_09_pingwest_dialogue",
+      "entity_id": "ent_zhu_xiaohu",
+      "region": "CN",
+      "title_zh": "朱啸虎品玩主舞台对谈实录：AI创业者要堂堂正正做一家中国公司",
+      "title_en": "Allen Zhu (Zhu Xiaohu) PingWest Stage Dialogue on Open-Source AI, Coding, Robotics & Globalization",
+      "published_at": "2025-09-22",
+      "source_url": "https://www.pingwest.com/a/307812",
+      "gold_claims": [
+        {
+          "gold_id": "rc_doc_08_g1",
+          "excerpt_quote": "都是负300%到负500%的毛利，收入涨得越快，VC的钱补贴得越跟不上。所以以后AI Coding就像水和电一样，几乎没有毛利，这对创业公司来说是没有意义的。",
+          "summary_zh": "AI编程赛道毛利率高达-300%至-500%且程序员毫无忠诚度，未来将沦为大厂近零毛利的获客补贴工具，创业公司毫无商业空间。",
+          "summary_en": "AI coding tools suffer -300% to -500% gross margins with zero developer loyalty and will devolve into a near-zero-margin Big Tech subsidy game unviable for startups.",
+          "status": "captured",
+          "matched_claim_id": "clm_zhu_2025_03_ai_coding_no_startup_chance",
+          "reason_zh": "量化负毛利与商业模式终局判断（R1–R6通过）；已被实时库合并归档捕获。",
+          "reason_en": "Quantified negative-margin and market-endgame thesis passing R1-R6; captured and linked in live corpus."
+        },
+        {
+          "gold_id": "rc_doc_08_g2",
+          "excerpt_quote": "我相信可能半年到一年，中国的开源模型就能跟美国的闭源模型齐头并进。到那个时候，开源模型肯定会成为最主流的趋势。",
+          "summary_zh": "半年到一年内（2026年春至秋），中国开源模型将与美国闭源前沿模型齐头并进，开源模型将成为全球绝对主流趋势。",
+          "summary_en": "Within 6 to 12 months (by late 2026), Chinese open-source models will match US closed-source frontier models and open-source will become the dominant mainstream trend.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5cn_zhu_2025_09_cn_opensource_parity_us_closed",
+          "reason_zh": "明确给出6–12个月时间窗的中美开闭源追赶预测（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Concrete 6-12 month US-closed vs China-open parity forecast passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_08_g3",
+          "excerpt_quote": "很多创业公司算ROI有个陷阱，就是他的机器人只能取代“半个人”，这个人你还是辞不掉，那就是假的ROI。",
+          "summary_zh": "商用机器人若只能替代“半个人”而无法真正缩减岗位编制，就是伪ROI；唯有能全环节取代整人的非人形专用“牛马机器人”才能跑通商业化。",
+          "summary_en": "Commercial robots that replace only 'half a person' without eliminating headcount yield fake ROI; only task-specific non-humanoid robots replacing an entire worker achieve real ROI.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5cn_zhu_2025_09_half_worker_fake_robot_roi",
+          "reason_zh": "清晰的具身机器人商业化经济性判据（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Sharp falsifiable commercial-ROI thesis for robotics deployment passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_08_g4",
+          "excerpt_quote": "今天要取代手机，还是非常非常难的。你看《黑镜》里做了很多假设，有些东西很有希望，但今天的技术还做不到。比如说一个随身的AI硬件，能记录你的一切并帮你分析，今天的电池、存储、联网能力都跟不上，可能还需要10年、20年。",
+          "summary_zh": "AI新硬件短期内很难取代智能手机；受限于电池、存储与联网技术，硬件迭代需以5–10年为单位，全天候记录分析的随身AI硬件仍需10至20年。",
+          "summary_en": "AI hardware will not replace smartphones anytime soon; constrained by battery, storage, and connectivity, hardware iterates on 5-10 year cycles and an always-on wearable AI companion is 10-20 years away.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5cn_zhu_2025_09_ai_hardware_cant_replace_phone",
+          "reason_zh": "含明确5–10年与10–20年硬件成熟时间表的消费硬件判断（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Explicit 5-10 and 10-20 year AI hardware maturation forecast passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_08_g5",
+          "excerpt_quote": "早期靠PLG可以的，可以到两千万美金，三千万美金，都是可以的，但是过五千万美金，必须去敲门，这个难度是不容易的。",
+          "summary_zh": "中国To B AI应用出海靠产品驱动增长（PLG）可做到2000万至3000万美元ARR，但突破5000万美元ARR必须转型本地化关系型销售（SLG）。",
+          "summary_en": "Chinese To-B AI apps expanding overseas can reach $20M-$30M ARR via PLG, but breaking past $50M ARR requires transitioning to localized relationship-driven SLG sales teams.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5cn_zhu_2025_09_plg_ceiling_50m_arr_needs_slg",
+          "reason_zh": "给出明确ARR增长阈值（$20M–$30M PLG上限 vs $50M SLG门槛）的商业化论断（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Quantified GTM scaling threshold ($20M-$30M PLG ceiling vs $50M SLG wall) for Chinese To-B AI startups, passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_08_x1",
+          "excerpt_quote": "要去离大厂不仅是一条马路，而是两条马路、三条马路之外寻找机会。",
+          "summary_zh": "创业者要到离大厂两条、三条马路之外的地方以三倍速狂奔寻找机会。",
+          "summary_en": "Founders must look for opportunities two or three streets away from Big Tech and sprint at triple speed.",
+          "status": "excluded_r1_r2",
+          "matched_claim_id": null,
+          "reason_zh": "按R2规则剔除：比喻式创业方法论建议，不具备可量化外部证伪条件。",
+          "reason_en": "Excluded under R2: metaphorical startup advice lacking falsifiable empirical metrics."
+        },
+        {
+          "gold_id": "rc_doc_08_x2",
+          "excerpt_quote": "Lovart他们的执行力非常强，我们三年前投的时候国内类似模式可能有二十几个企业，到今天他已经在国内遥遥领先了。",
+          "summary_zh": "称赞自家所投项目Lovart执行力极强、目前在国内遥遥领先。",
+          "summary_en": "Praises portfolio company Lovart for strong execution and leading domestic peers.",
+          "status": "excluded_r1_r2",
+          "matched_claim_id": null,
+          "reason_zh": "按R1+/R3规则剔除：投资人对自家被投企业的常规背书宣传。",
+          "reason_en": "Excluded under R1+/R3: routine VC portfolio self-promotion."
+        }
+      ]
+    },
+    {
+      "doc_id": "rc_doc_09",
+      "source_id": "src_w2cn_yan_2024_04_qq",
+      "entity_id": "ent_yan_junjie",
+      "region": "CN",
+      "title_zh": "闫俊杰《晚点LatePost》专访：AGI不是大杀器，是普通人每天用的产品",
+      "title_en": "Yan Junjie (MiniMax) LatePost Interview: AGI Is an Everyday Product for Ordinary People",
+      "published_at": "2024-04-17",
+      "source_url": "https://news.qq.com/rain/a/20240417A03YDS00",
+      "gold_claims": [
+        {
+          "gold_id": "rc_doc_09_g1",
+          "excerpt_quote": "我们当时放了 80 % 以上的算力和研发资源做 MoE，而且没有 Plan B。",
+          "summary_zh": "要训练万亿参数模型并服务千万至亿级用户，稠密模型在Token成本与延时上必将崩溃，MoE混合专家架构是唯一可行路线。",
+          "summary_en": "To scale trillion-parameter models to tens of millions of users, dense models collapse on token cost and latency—making Mixture-of-Experts (MoE) mandatory with no Plan B.",
+          "status": "captured",
+          "matched_claim_id": "clm_w2cn_yan_2024_04_moe_over_dense_no_plan_b",
+          "reason_zh": "明确的架构路线豪赌与成本延时推理（R1–R6通过）；已被实时库捕获。",
+          "reason_en": "Decisive architectural commitment backed by cost/latency physics passing R1-R6; captured in live corpus."
+        },
+        {
+          "gold_id": "rc_doc_09_g2",
+          "excerpt_quote": "如果没有产品承接，即使你有一个技术进展，它最终也不是你的。",
+          "summary_zh": "世界上不会再出现像OpenAI那样领先十倍、拥有一年独占窗口的公司，因此中国独立大模型创业公司必须同时做模型和大众2C产品。",
+          "summary_en": "No future company will hold OpenAI's 10x single-year technical lead; therefore independent Chinese foundation-model startups must excel at both models and mass-market 2C products.",
+          "status": "captured",
+          "matched_claim_id": "clm_w2cn_yan_2024_04_dual_engine_2c_product",
+          "reason_zh": "直接反驳“创业公司不宜双轮驱动”的商业战略论断（R1–R6通过）；已被实时库捕获。",
+          "reason_en": "Strategic thesis countering Robin Li's anti-dual-engine stance, passing R1-R6; captured in live corpus."
+        },
+        {
+          "gold_id": "rc_doc_09_g3",
+          "excerpt_quote": "二是实现同样精度的模型，需要的算力和资金投入可能每年降几倍，因为算法和学术界公开的东西越来越多",
+          "summary_zh": "得益于算法演进与学术界开源扩散，达到同等精度大模型的算力与资金投入将每年下降数倍。",
+          "summary_en": "Driven by algorithmic improvements and open academic research, the compute and capital required to train models of equal accuracy will drop several-fold each year.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5cn_yan_2024_04_model_cost_drops_multi_fold_yearly",
+          "reason_zh": "可由2024–2026同等基准训练成本曲线直接验证的经济学论断（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Quantifiable training-cost deflation thesis passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_09_g4",
+          "excerpt_quote": "但实际上 token 在 20 万、30 万量级时，线性和非线性效果差不多，因为二次函数在前期时近似线性函数。差别在 80 万到 100 万 token 时才特别明显。",
+          "summary_zh": "线性注意力机制相对传统二次复杂度Transformer的显著效率优势并非体现在20–30万Token，而是在80万至100万Token以上超长上下文量级才会真正爆发。",
+          "summary_en": "Linear attention's decisive efficiency advantage over quadratic Transformer attention does not emerge at 200K-300K tokens, but becomes dramatic at 800K-1M+ token contexts.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5cn_yan_2024_04_linear_attention_wins_at_1m_tokens",
+          "reason_zh": "高度具体的注意力机制复杂度临界点技术论断（80万–100万Token），通过R1–R6；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Highly specific architectural crossover thesis (800K-1M+ tokens for linear attention) passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_09_g5",
+          "excerpt_quote": "中国公司会做出类似 GPT-4 的东西，并且不止一家。但更应该思考的是，再往后该怎么办？",
+          "summary_zh": "2024年内将有不止一家中国公司做出达到GPT-4水准的大模型。",
+          "summary_en": "Within 2024, more than one Chinese AI company will build frontier models matching GPT-4 capability.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5cn_yan_2024_04_multiple_cn_firms_reach_gpt4",
+          "reason_zh": "含明确2024年截止时间与GPT-4能力基线的可验证预测（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Concrete end-2024 capability forecast benchmarked against GPT-4, passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_09_x1",
+          "excerpt_quote": "我们有一句话，Intelligence with everyone，我们并不是这个技术的 owner，这是我们最核心的信仰。",
+          "summary_zh": "MiniMax核心信仰是“Intelligence with everyone”，强调公司并非技术独占者。",
+          "summary_en": "MiniMax's core motto is 'Intelligence with everyone,' emphasizing the company does not solely own the technology.",
+          "status": "excluded_r1_r2",
+          "matched_claim_id": null,
+          "reason_zh": "按R2规则剔除：品牌使命口号，不可证伪。",
+          "reason_en": "Excluded under R2: brand mission slogan, unfalsifiable."
+        },
+        {
+          "gold_id": "rc_doc_09_x2",
+          "excerpt_quote": "技术上如何达到 GPT-4，产品上如何把用户规模翻十倍，单个产品能突破千万 DAU。",
+          "summary_zh": "2024年给团队定下的目标是技术追齐GPT-4、用户规模翻十倍且单产品破千万DAU。",
+          "summary_en": "Internal 2024 team goals are matching GPT-4, 10x user growth, and reaching 10M DAU on a single product.",
+          "status": "excluded_r1_r2",
+          "matched_claim_id": null,
+          "reason_zh": "按R2规则剔除：企业内部年度OKR绩效目标。",
+          "reason_en": "Excluded under R2: internal corporate annual OKR target."
+        },
+        {
+          "gold_id": "rc_doc_09_x3",
+          "excerpt_quote": "第一是不走捷径，我们好多次走捷径，结果都被打得很惨；第二个是 User-in-the-Loop；第三是技术驱动。",
+          "summary_zh": "希望公司形成不走捷径、用户闭环与技术驱动的企业文化。",
+          "summary_en": "Hopes company culture embodies taking no shortcuts, User-in-the-Loop, and being technology-driven.",
+          "status": "excluded_r1_r2",
+          "matched_claim_id": null,
+          "reason_zh": "按R2规则剔除：内部企业文化价值观口号。",
+          "reason_en": "Excluded under R2: internal company culture values slogan."
+        }
+      ]
+    },
+    {
+      "doc_id": "rc_doc_10",
+      "source_id": "src_w2cn_ren_2025_12_eeo_icpc",
+      "entity_id": "ent_ren_zhengfei",
+      "region": "CN",
+      "title_zh": "任正非上海练秋湖ICPC全球优胜者座谈1.4万字实录",
+      "title_en": "Ren Zhengfei 14,000-Character Dialogue with ICPC World Finalists & Coaches",
+      "published_at": "2025-12-05",
+      "source_url": "http://www.eeo.com.cn/2025/1205/771109.shtml",
+      "gold_claims": [
+        {
+          "gold_id": "rc_doc_10_g1",
+          "excerpt_quote": "我认为以后是算力过剩的，不是你想象的算力不足。",
+          "summary_zh": "未来AI行业必然迎来“算力过剩的时代”而非持续算力短缺，因为超节点算力供给按线性扩张而行业真实需求未必线性匹配。",
+          "summary_en": "The AI industry will inevitably enter an era of compute oversupply rather than perpetual compute shortage as linear hardware expansion outruns nonlinear real-world demand.",
+          "status": "captured",
+          "matched_claim_id": "clm_w2cn_ren_2025_12_compute_oversupply_coming",
+          "reason_zh": "强反共识算力周期判断（R1–R6通过）；已被实时库捕获。",
+          "reason_en": "Strongly contrarian compute-cycle forecast passing R1-R6; captured in live corpus."
+        },
+        {
+          "gold_id": "rc_doc_10_g2",
+          "excerpt_quote": "IT公司对人类的贡献就2%， AI在产业上的贡献会占到98%，例如驾驶、矿山开采、炼钢、水利、玻璃、医疗……，它贡献的价值巨大。",
+          "summary_zh": "AI真正的社会经济价值中，发明AI的IT公司仅占约2%，而AI在矿山、炼钢、医疗、交通等实体产业的垂直应用贡献将占到98%。",
+          "summary_en": "Of AI's societal economic value, IT companies inventing AI contribute only ~2%, while industrial vertical applications across mining, steel, healthcare, and transport will account for 98%.",
+          "status": "captured",
+          "matched_claim_id": "clm_w4cn_ren_2025_12_it_2pct_industry_98pct",
+          "reason_zh": "明确量化产业价值分配比例（98%实体应用 vs 2% IT模型厂商）的宏大经济判断（R1–R6通过）；已在Wave 4（wave4_recall_cn）通过新京报同源实录镜像成功捕获。",
+          "reason_en": "Quantified value-capture thesis (98% industrial deployment vs 2% IT inventors) passing R1-R6; captured in Wave 4 (wave4_recall_cn) via syndicated mirror of the same transcript."
+        },
+        {
+          "gold_id": "rc_doc_10_g3",
+          "excerpt_quote": "随着大模型和智能体技术在软件开发中的广泛应用，AI辅助计算机软件编程已经释放了约30%的软件工程师的工作量，未来可能达到60-70%。",
+          "summary_zh": "大模型与智能体辅助编程已释放约30%的软件工程师工作量，未来该比例有望进一步提升至60%至70%。",
+          "summary_en": "AI-assisted software engineering has already freed roughly 30% of software engineers' workload and will likely reach 60-70% in the future.",
+          "status": "captured",
+          "matched_claim_id": "clm_w5cn_ren_2025_12_ai_coding_frees_30_to_70pct",
+          "reason_zh": "含明确量化研发提效幅度（30%→60–70%）的工程生产力预测（R1–R6通过）；已于Wave 5长文深度榨取补齐入库。",
+          "reason_en": "Quantified software-engineering automation forecast (30% rising to 60-70%) passing R1-R6; captured in Wave 5 deep transcript exhaustion."
+        },
+        {
+          "gold_id": "rc_doc_10_g4",
+          "excerpt_quote": "AI要真正产生出价值，需要全社会的协作，发挥各自的优势。没有网络的算力是信息孤岛，孤岛化的AI无法实现真正的智能。",
+          "summary_zh": "没有高速通信网络连接的算力只是信息孤岛、无法实现真正智能，先进联接技术（5G/光通信/核心网）是AI规模化创造价值的先决底座。",
+          "summary_en": "Compute without advanced networking is merely an information island unable to achieve true intelligence; high-speed communications infrastructure is essential for AI value creation.",
+          "status": "captured",
+          "matched_claim_id": "clm_w4cn_ren_2025_12_compute_without_network_island",
+          "reason_zh": "全文核心标题论点，强调集群/广域通信联接对AI落地价值的决定性作用（R1–R6通过）；已在Wave 4（wave4_recall_cn）成功补录捕获。",
+          "reason_en": "Headline infrastructure thesis asserting network connectivity is decisive for unlocking AI value, passing R1-R6; captured in Wave 4 (wave4_recall_cn)."
+        },
+        {
+          "gold_id": "rc_doc_10_x1",
+          "excerpt_quote": "你们是年轻人的榜样，时代的希望是寄托在你们青年人身上的。",
+          "summary_zh": "称赞ICPC获奖选手是年轻人的榜样，时代的希望寄托在青年人身上。",
+          "summary_en": "Praises ICPC medalists as role models carrying the hopes of the era.",
+          "status": "excluded_r1_r2",
+          "matched_claim_id": null,
+          "reason_zh": "按R2规则剔除：座谈会礼节性青年寄语，无任何可证伪预测内容。",
+          "reason_en": "Excluded under R2: ceremonial youth encouragement with zero falsifiable predictive content."
+        },
+        {
+          "gold_id": "rc_doc_10_x2",
+          "excerpt_quote": "但是你能摸高，就不要去摸低，就不要走商业化的道路，你总有一天能摸到真理。",
+          "summary_zh": "鼓励有能力冲击基础科学巅峰的年轻人不要走商业化道路，总有一天能摸到真理。",
+          "summary_en": "Encourages top young talent capable of reaching scientific peaks to avoid commercialization and pursue truth.",
+          "status": "excluded_r1_r2",
+          "matched_claim_id": null,
+          "reason_zh": "按R2规则剔除：规范性个人职业人生建议，无法外部证伪。",
+          "reason_en": "Excluded under R2: normative personal career advice, unfalsifiable."
+        }
+      ]
+    }
+  ]
+}

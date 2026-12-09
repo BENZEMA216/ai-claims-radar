@@ -1,0 +1,34 @@
+# Private Zone-A Archives & Local Crawler State (NEVER commit)
+archive/
+datasets/*/raw/
+poc/*/raw/
+**/raw_sources*.json
+*.sqlite3
+*.db
+
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.benchmarks/
+.venv/
+venv/
+
+# Node / Next.js
+web/node_modules/
+web/.next/
+web/out/
+web/src/generated/
+web/public/api/
+web/public/llms.txt
+web/next-env.d.ts
+web/tsconfig.tsbuildinfo
+
+# OS & Logs
+.DS_Store
+*.log

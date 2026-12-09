@@ -1,0 +1,5 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="32" height="32" rx="8" fill="#FAF9F6" stroke="#E5E1D8" stroke-width="1"/>
+  <text x="6.5" y="22.5" fill="#111111" font-family="'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace" font-size="18" font-weight="600" letter-spacing="-0.04em">a</text>
+  <rect x="20.5" y="19" width="4" height="4" fill="#111111"/>
+</svg>

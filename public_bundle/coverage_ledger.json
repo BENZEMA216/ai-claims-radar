@@ -1,0 +1,1100 @@
+{
+  "schema_version": "1.0",
+  "as_of_date": "2026-12-06",
+  "generated_at": "2026-12-08T19:08:34Z",
+  "methodology_version": "v1.0",
+  "tracking_window": {
+    "start": "2022-11-30",
+    "end": "2026-12-06"
+  },
+  "summary": {
+    "total_raw_docs_scanned": 1675,
+    "census_urls_indexed": 8655,
+    "census_docs_archived": 903,
+    "census_signal_docs": 695,
+    "census_noise_docs": 208,
+    "curated_primary_sources": 772,
+    "catalog_person_entities": 177,
+    "catalog_official_labs": 25,
+    "catalog_total_entities": 202,
+    "active_entities_total": 177,
+    "active_person_entities": 154,
+    "active_official_labs": 23,
+    "official_labs_coverage_pct": 92.0,
+    "tier1_persons_total": 32,
+    "tier1_persons_covered": 32,
+    "tier1_persons_coverage_pct": 100.0,
+    "tier1_labs_total": 17,
+    "tier1_labs_covered": 17,
+    "total_claims": 815,
+    "total_verifications": 815,
+    "qualified_entities": 42,
+    "min_sample_threshold": 5,
+    "verbatim_quote_pass_rate_pct": 100.0,
+    "sha256_integrity_rate_pct": 100.0,
+    "firewall_violations": 0,
+    "calibration_v2_purged": 148,
+    "calibration_v2_recalibrated": 14,
+    "recheck_queue": {
+      "total_pending": 193,
+      "total_contested": 12,
+      "due_now_count": 0,
+      "due_within_90d_count": 8,
+      "upcoming_count": 198,
+      "total_queued": 206,
+      "source": "recheck_queue_snapshot",
+      "as_of_date": "2026-12-06"
+    }
+  },
+  "tier_breakdown": {
+    "tier1": {
+      "persons_total": 32,
+      "persons_covered": 32,
+      "labs_total": 17,
+      "labs_covered": 17,
+      "total": 49,
+      "covered": 49,
+      "coverage_pct": 100.0
+    },
+    "tier2": {
+      "persons_total": 114,
+      "persons_covered": 108,
+      "labs_total": 8,
+      "labs_covered": 6,
+      "total": 122,
+      "covered": 114,
+      "coverage_pct": 93.4
+    },
+    "tier3": {
+      "persons_total": 31,
+      "persons_covered": 14,
+      "labs_total": 0,
+      "labs_covered": 0,
+      "total": 31,
+      "covered": 14,
+      "coverage_pct": 45.2
+    }
+  },
+  "year_distribution": [
+    {
+      "year": "2022",
+      "count": 12,
+      "share_pct": 1.5
+    },
+    {
+      "year": "2023",
+      "count": 128,
+      "share_pct": 15.7
+    },
+    {
+      "year": "2024",
+      "count": 230,
+      "share_pct": 28.2
+    },
+    {
+      "year": "2025",
+      "count": 289,
+      "share_pct": 35.5
+    },
+    {
+      "year": "2026",
+      "count": 156,
+      "share_pct": 19.1
+    }
+  ],
+  "year_counts": {
+    "2022": 12,
+    "2023": 128,
+    "2024": 230,
+    "2025": 289,
+    "2026": 156
+  },
+  "claim_type_counts": {
+    "prediction": 399,
+    "promise": 69,
+    "thesis": 347
+  },
+  "claim_type_distribution": {
+    "prediction": {
+      "count": 399,
+      "share_pct": 49.0
+    },
+    "promise": {
+      "count": 69,
+      "share_pct": 8.5
+    },
+    "thesis": {
+      "count": 347,
+      "share_pct": 42.6
+    }
+  },
+  "verdict_counts": {
+    "confirmed": 364,
+    "partially_confirmed": 72,
+    "refuted": 174,
+    "contested": 12,
+    "pending": 193
+  },
+  "verdict_distribution": {
+    "confirmed": {
+      "count": 364,
+      "share_pct": 44.7
+    },
+    "partially_confirmed": {
+      "count": 72,
+      "share_pct": 8.8
+    },
+    "refuted": {
+      "count": 174,
+      "share_pct": 21.3
+    },
+    "contested": {
+      "count": 12,
+      "share_pct": 1.5
+    },
+    "pending": {
+      "count": 193,
+      "share_pct": 23.7
+    }
+  },
+  "region_distribution": {
+    "CN": 296,
+    "US": 451,
+    "GLOBAL": 68
+  },
+  "anti_bias_metrics": {
+    "hard_deadline_claims_count": 589,
+    "prediction_plus_promise_count": 468,
+    "prediction_plus_promise_share_pct": 57.4,
+    "refuted_count": 174,
+    "refuted_share_of_resolved_pct": 28.5,
+    "direction_right_timing_wrong_count": 35,
+    "stance_flip_candidates_count": 7
+  },
+  "blog_census": {
+    "report_present": true,
+    "source_kind": "exhaustive_census",
+    "generated_at": "2026-12-07T13:03:25Z",
+    "total_labs": 25,
+    "labs_crawled_ok": 24,
+    "total_urls_indexed": 8655,
+    "total_docs_archived": 903,
+    "total_signal_docs": 695,
+    "total_noise_docs": 208,
+    "labs": [
+      {
+        "org_entity_id": "ent_openai",
+        "blog_id": "blog_openai",
+        "name_en": "OpenAI News & Research",
+        "name_zh": "OpenAI 官方博客与新闻",
+        "region": "US",
+        "priority_tier": "tier1",
+        "blog_url": "https://openai.com/news/",
+        "acquisition_mode": "rss",
+        "census_status": "ok",
+        "urls_discovered": 1445,
+        "docs_archived": 40,
+        "signal_docs": 24,
+        "noise_docs": 16,
+        "verified_claims": 7,
+        "earliest_date": "2022-11-03",
+        "latest_date": "2026-12-05",
+        "last_crawled_at": "2026-12-07T13:02:56Z"
+      },
+      {
+        "org_entity_id": "ent_anthropic",
+        "blog_id": "blog_anthropic",
+        "name_en": "Anthropic News & Research",
+        "name_zh": "Anthropic 官方新闻与研究",
+        "region": "US",
+        "priority_tier": "tier1",
+        "blog_url": "https://www.anthropic.com/news",
+        "acquisition_mode": "http_scrape",
+        "census_status": "ok",
+        "urls_discovered": 509,
+        "docs_archived": 40,
+        "signal_docs": 33,
+        "noise_docs": 7,
+        "verified_claims": 7,
+        "earliest_date": "2023-01-05",
+        "latest_date": "2026-12-05",
+        "last_crawled_at": "2026-12-07T13:02:51Z"
+      },
+      {
+        "org_entity_id": "ent_google_deepmind",
+        "blog_id": "blog_google_deepmind",
+        "name_en": "Google DeepMind Blog",
+        "name_zh": "Google DeepMind 官方博客",
+        "region": "US",
+        "priority_tier": "tier1",
+        "blog_url": "https://deepmind.google/blog/",
+        "acquisition_mode": "rss",
+        "census_status": "ok",
+        "urls_discovered": 414,
+        "docs_archived": 40,
+        "signal_docs": 33,
+        "noise_docs": 7,
+        "verified_claims": 1,
+        "earliest_date": "2026-01-29",
+        "latest_date": "2026-12-01",
+        "last_crawled_at": "2026-12-07T13:03:12Z"
+      },
+      {
+        "org_entity_id": "ent_google_ai",
+        "blog_id": "blog_google_ai",
+        "name_en": "Google AI Blog (The Keyword)",
+        "name_zh": "Google AI 官方博客",
+        "region": "US",
+        "priority_tier": "tier1",
+        "blog_url": "https://blog.google/innovation-and-ai/technology/ai/",
+        "acquisition_mode": "rss",
+        "census_status": "ok",
+        "urls_discovered": 75,
+        "docs_archived": 40,
+        "signal_docs": 24,
+        "noise_docs": 16,
+        "verified_claims": 1,
+        "earliest_date": "2017-11-30",
+        "latest_date": "2026-12-03",
+        "last_crawled_at": "2026-12-07T13:02:48Z"
+      },
+      {
+        "org_entity_id": "ent_meta_ai",
+        "blog_id": "blog_meta_ai",
+        "name_en": "Meta AI & Superintelligence Labs Blog",
+        "name_zh": "Meta AI 官方博客",
+        "region": "US",
+        "priority_tier": "tier1",
+        "blog_url": "https://ai.meta.com/blog/",
+        "acquisition_mode": "http_scrape",
+        "census_status": "ok",
+        "urls_discovered": 35,
+        "docs_archived": 34,
+        "signal_docs": 29,
+        "noise_docs": 5,
+        "verified_claims": 3,
+        "earliest_date": "2025-10-17",
+        "latest_date": "2026-12-06",
+        "last_crawled_at": "2026-12-07T13:02:43Z"
+      },
+      {
+        "org_entity_id": "ent_xai",
+        "blog_id": "blog_xai",
+        "name_en": "xAI News & Blog",
+        "name_zh": "xAI 官方新闻与博客",
+        "region": "US",
+        "priority_tier": "tier1",
+        "blog_url": "https://x.ai/news",
+        "acquisition_mode": "ego_lite_browser",
+        "census_status": "browser_or_wayback_required",
+        "urls_discovered": 0,
+        "docs_archived": 0,
+        "signal_docs": 0,
+        "noise_docs": 0,
+        "verified_claims": 1,
+        "earliest_date": "2026-05-06",
+        "latest_date": "2026-05-06",
+        "last_crawled_at": "2026-12-07T13:02:39Z"
+      },
+      {
+        "org_entity_id": "ent_nvidia",
+        "blog_id": "blog_nvidia",
+        "name_en": "NVIDIA Official Blog",
+        "name_zh": "英伟达（NVIDIA）官方博客",
+        "region": "US",
+        "priority_tier": "tier1",
+        "blog_url": "https://blogs.nvidia.com/",
+        "acquisition_mode": "rss",
+        "census_status": "ok",
+        "urls_discovered": 2343,
+        "docs_archived": 40,
+        "signal_docs": 35,
+        "noise_docs": 5,
+        "verified_claims": 1,
+        "earliest_date": "2014-11-14",
+        "latest_date": "2026-12-03",
+        "last_crawled_at": "2026-12-07T13:02:47Z"
+      },
+      {
+        "org_entity_id": "ent_microsoft_ai",
+        "blog_id": "blog_microsoft_ai",
+        "name_en": "Microsoft Research & Microsoft AI Blog",
+        "name_zh": "微软研究院与 Microsoft AI 博客",
+        "region": "US",
+        "priority_tier": "tier1",
+        "blog_url": "https://www.microsoft.com/en-us/research/blog/",
+        "acquisition_mode": "rss",
+        "census_status": "ok",
+        "urls_discovered": 49,
+        "docs_archived": 40,
+        "signal_docs": 37,
+        "noise_docs": 3,
+        "verified_claims": 2,
+        "earliest_date": "2026-05-13",
+        "latest_date": "2026-12-03",
+        "last_crawled_at": "2026-12-07T13:03:19Z"
+      },
+      {
+        "org_entity_id": "ent_aws_ml",
+        "blog_id": "blog_aws_ml",
+        "name_en": "AWS Machine Learning Blog",
+        "name_zh": "亚马逊云科技（AWS）机器学习博客",
+        "region": "US",
+        "priority_tier": "tier2",
+        "blog_url": "https://aws.amazon.com/blogs/machine-learning/",
+        "acquisition_mode": "rss",
+        "census_status": "ok",
+        "urls_discovered": 72,
+        "docs_archived": 40,
+        "signal_docs": 37,
+        "noise_docs": 3,
+        "verified_claims": 0,
+        "earliest_date": "2025-07-11",
+        "latest_date": "2026-12-04",
+        "last_crawled_at": "2026-12-07T13:02:54Z"
+      },
+      {
+        "org_entity_id": "ent_apple_ml",
+        "blog_id": "blog_apple_ml",
+        "name_en": "Apple Machine Learning Research",
+        "name_zh": "苹果机器学习研究博客",
+        "region": "US",
+        "priority_tier": "tier2",
+        "blog_url": "https://machinelearning.apple.com/",
+        "acquisition_mode": "rss",
+        "census_status": "ok",
+        "urls_discovered": 1255,
+        "docs_archived": 40,
+        "signal_docs": 22,
+        "noise_docs": 18,
+        "verified_claims": 2,
+        "earliest_date": "2026-11-11",
+        "latest_date": "2026-12-05",
+        "last_crawled_at": "2026-12-07T13:02:53Z"
+      },
+      {
+        "org_entity_id": "ent_thinking_machines",
+        "blog_id": "blog_thinking_machines",
+        "name_en": "Thinking Machines Lab Blog (Connectionism)",
+        "name_zh": "Thinking Machines Lab 官方博客",
+        "region": "US",
+        "priority_tier": "tier1",
+        "blog_url": "https://thinkingmachines.ai/blog/",
+        "acquisition_mode": "http_scrape",
+        "census_status": "ok",
+        "urls_discovered": 18,
+        "docs_archived": 18,
+        "signal_docs": 11,
+        "noise_docs": 7,
+        "verified_claims": 1,
+        "earliest_date": "2025-09-10",
+        "latest_date": "2026-11-13",
+        "last_crawled_at": "2026-12-07T13:02:50Z"
+      },
+      {
+        "org_entity_id": "ent_cursor",
+        "blog_id": "blog_cursor",
+        "name_en": "Cursor Official Blog",
+        "name_zh": "Cursor 官方博客",
+        "region": "US",
+        "priority_tier": "tier2",
+        "blog_url": "https://cursor.com/blog",
+        "acquisition_mode": "http_scrape",
+        "census_status": "ok",
+        "urls_discovered": 130,
+        "docs_archived": 40,
+        "signal_docs": 28,
+        "noise_docs": 12,
+        "verified_claims": 1,
+        "earliest_date": "2024-09-01",
+        "latest_date": "2026-10-29",
+        "last_crawled_at": "2026-12-07T13:02:55Z"
+      },
+      {
+        "org_entity_id": "ent_huggingface",
+        "blog_id": "blog_huggingface",
+        "name_en": "Hugging Face Blog",
+        "name_zh": "Hugging Face 官方博客",
+        "region": "US",
+        "priority_tier": "tier2",
+        "blog_url": "https://huggingface.co/blog",
+        "acquisition_mode": "rss",
+        "census_status": "ok",
+        "urls_discovered": 950,
+        "docs_archived": 40,
+        "signal_docs": 35,
+        "noise_docs": 5,
+        "verified_claims": 1,
+        "earliest_date": "2022-11-02",
+        "latest_date": "2026-12-04",
+        "last_crawled_at": "2026-12-07T13:03:03Z"
+      },
+      {
+        "org_entity_id": "ent_vercel",
+        "blog_id": "blog_vercel",
+        "name_en": "Vercel Official Blog",
+        "name_zh": "Vercel 官方博客",
+        "region": "US",
+        "priority_tier": "tier2",
+        "blog_url": "https://vercel.com/blog",
+        "acquisition_mode": "rss",
+        "census_status": "ok",
+        "urls_discovered": 599,
+        "docs_archived": 40,
+        "signal_docs": 18,
+        "noise_docs": 22,
+        "verified_claims": 0,
+        "earliest_date": "2019-05-03",
+        "latest_date": "2026-12-04",
+        "last_crawled_at": "2026-12-07T13:03:10Z"
+      },
+      {
+        "org_entity_id": "ent_mistral",
+        "blog_id": "blog_mistral",
+        "name_en": "Mistral AI News",
+        "name_zh": "Mistral AI 官方新闻与发布",
+        "region": "GLOBAL",
+        "priority_tier": "tier1",
+        "blog_url": "https://mistral.ai/news/",
+        "acquisition_mode": "http_scrape",
+        "census_status": "ok",
+        "urls_discovered": 130,
+        "docs_archived": 40,
+        "signal_docs": 34,
+        "noise_docs": 6,
+        "verified_claims": 2,
+        "earliest_date": "2024-02-06",
+        "latest_date": "2026-12-03",
+        "last_crawled_at": "2026-12-07T13:03:06Z"
+      },
+      {
+        "org_entity_id": "ent_deepseek",
+        "blog_id": "blog_deepseek",
+        "name_en": "DeepSeek Updates & GitHub Releases",
+        "name_zh": "DeepSeek（深度求索）官方更新与开源发布",
+        "region": "CN",
+        "priority_tier": "tier1",
+        "blog_url": "https://api-docs.deepseek.com/updates/",
+        "acquisition_mode": "github_api",
+        "census_status": "ok",
+        "urls_discovered": 67,
+        "docs_archived": 40,
+        "signal_docs": 29,
+        "noise_docs": 11,
+        "verified_claims": 1,
+        "earliest_date": "2025-01-15",
+        "latest_date": "2026-11-26",
+        "last_crawled_at": "2026-12-07T13:03:00Z"
+      },
+      {
+        "org_entity_id": "ent_qwen",
+        "blog_id": "blog_qwen",
+        "name_en": "Alibaba Qwen Official Blog",
+        "name_zh": "阿里通义千问（Qwen）官方博客",
+        "region": "CN",
+        "priority_tier": "tier1",
+        "blog_url": "https://qwen.ai/blog",
+        "acquisition_mode": "rss",
+        "census_status": "ok",
+        "urls_discovered": 106,
+        "docs_archived": 40,
+        "signal_docs": 35,
+        "noise_docs": 5,
+        "verified_claims": 2,
+        "earliest_date": "2022-11-14",
+        "latest_date": "2025-09-23",
+        "last_crawled_at": "2026-12-07T13:03:05Z"
+      },
+      {
+        "org_entity_id": "ent_bytedance_seed",
+        "blog_id": "blog_bytedance_seed",
+        "name_en": "ByteDance Seed Research Blog",
+        "name_zh": "字节跳动 Seed 官方研究博客",
+        "region": "CN",
+        "priority_tier": "tier1",
+        "blog_url": "https://seed.bytedance.com/en/blog",
+        "acquisition_mode": "http_scrape",
+        "census_status": "ok",
+        "urls_discovered": 67,
+        "docs_archived": 40,
+        "signal_docs": 29,
+        "noise_docs": 11,
+        "verified_claims": 1,
+        "earliest_date": "2024-05-13",
+        "latest_date": "2026-05-15",
+        "last_crawled_at": "2026-12-07T13:03:06Z"
+      },
+      {
+        "org_entity_id": "ent_moonshot_kimi",
+        "blog_id": "blog_moonshot_kimi",
+        "name_en": "Moonshot AI / Kimi Official Blog",
+        "name_zh": "月之暗面（Kimi）官方博客与开源仓库",
+        "region": "CN",
+        "priority_tier": "tier1",
+        "blog_url": "https://www.kimi.com/blog/",
+        "acquisition_mode": "http_scrape",
+        "census_status": "ok",
+        "urls_discovered": 53,
+        "docs_archived": 40,
+        "signal_docs": 30,
+        "noise_docs": 10,
+        "verified_claims": 1,
+        "earliest_date": "2024-07-29",
+        "latest_date": "2026-07-27",
+        "last_crawled_at": "2026-12-07T13:03:14Z"
+      },
+      {
+        "org_entity_id": "ent_zhipu",
+        "blog_id": "blog_zhipu",
+        "name_en": "Zhipu AI (Z.ai) Official Portal & GitHub",
+        "name_zh": "智谱（Zhipu AI）官方门户与开源仓库",
+        "region": "CN",
+        "priority_tier": "tier1",
+        "blog_url": "https://www.zhipuai.cn/zh",
+        "acquisition_mode": "github_api",
+        "census_status": "ok",
+        "urls_discovered": 57,
+        "docs_archived": 40,
+        "signal_docs": 37,
+        "noise_docs": 3,
+        "verified_claims": 1,
+        "earliest_date": "2023-06-25",
+        "latest_date": "2026-11-22",
+        "last_crawled_at": "2026-12-07T13:03:12Z"
+      },
+      {
+        "org_entity_id": "ent_minimax",
+        "blog_id": "blog_minimax",
+        "name_en": "MiniMax Official Newsroom",
+        "name_zh": "MiniMax（稀宇极智）官方新闻中心",
+        "region": "CN",
+        "priority_tier": "tier1",
+        "blog_url": "https://www.minimax.io/news",
+        "acquisition_mode": "http_scrape",
+        "census_status": "ok",
+        "urls_discovered": 69,
+        "docs_archived": 40,
+        "signal_docs": 33,
+        "noise_docs": 7,
+        "verified_claims": 1,
+        "earliest_date": "2025-01-27",
+        "latest_date": "2026-12-06",
+        "last_crawled_at": "2026-12-07T13:03:17Z"
+      },
+      {
+        "org_entity_id": "ent_tencent_hunyuan",
+        "blog_id": "blog_tencent_hunyuan",
+        "name_en": "Tencent Hunyuan Official Portal & GitHub",
+        "name_zh": "腾讯混元（Hunyuan）官方门户与开源仓库",
+        "region": "CN",
+        "priority_tier": "tier1",
+        "blog_url": "https://hunyuan.tencent.com/",
+        "acquisition_mode": "github_api",
+        "census_status": "ok",
+        "urls_discovered": 90,
+        "docs_archived": 40,
+        "signal_docs": 36,
+        "noise_docs": 4,
+        "verified_claims": 1,
+        "earliest_date": "2024-12-17",
+        "latest_date": "2026-11-16",
+        "last_crawled_at": "2026-12-07T13:03:15Z"
+      },
+      {
+        "org_entity_id": "ent_stepfun",
+        "blog_id": "blog_stepfun",
+        "name_en": "StepFun Official Portal & GitHub",
+        "name_zh": "阶跃星辰（StepFun）官方门户与开源仓库",
+        "region": "CN",
+        "priority_tier": "tier2",
+        "blog_url": "https://www.stepfun.com/",
+        "acquisition_mode": "github_api",
+        "census_status": "ok",
+        "urls_discovered": 35,
+        "docs_archived": 34,
+        "signal_docs": 23,
+        "noise_docs": 11,
+        "verified_claims": 1,
+        "earliest_date": "2023-06-20",
+        "latest_date": "2026-04-29",
+        "last_crawled_at": "2026-12-07T13:03:11Z"
+      },
+      {
+        "org_entity_id": "ent_xiaomi_mimo",
+        "blog_id": "blog_xiaomi_mimo",
+        "name_en": "Xiaomi MiMo Official Portal & GitHub",
+        "name_zh": "小米 MiMo 大模型官方门户与开源仓库",
+        "region": "CN",
+        "priority_tier": "tier2",
+        "blog_url": "https://mimo.xiaomi.com/",
+        "acquisition_mode": "github_api",
+        "census_status": "ok",
+        "urls_discovered": 18,
+        "docs_archived": 17,
+        "signal_docs": 16,
+        "noise_docs": 1,
+        "verified_claims": 1,
+        "earliest_date": "2023-06-20",
+        "latest_date": "2026-08-11",
+        "last_crawled_at": "2026-12-07T13:03:13Z"
+      },
+      {
+        "org_entity_id": "ent_baidu_ernie",
+        "blog_id": "blog_baidu_ernie",
+        "name_en": "Baidu ERNIE Official Blog",
+        "name_zh": "百度文心（ERNIE）官方博客",
+        "region": "CN",
+        "priority_tier": "tier2",
+        "blog_url": "https://ernie.baidu.com/blog/",
+        "acquisition_mode": "http_scrape",
+        "census_status": "ok",
+        "urls_discovered": 69,
+        "docs_archived": 40,
+        "signal_docs": 27,
+        "noise_docs": 13,
+        "verified_claims": 1,
+        "earliest_date": "2022-12-13",
+        "latest_date": "2026-11-11",
+        "last_crawled_at": "2026-12-07T13:03:25Z"
+      }
+    ]
+  },
+  "calibration_v2": {
+    "round1_audited": 50,
+    "before_claims": 412,
+    "after_claims": 264,
+    "total_purged": 148,
+    "total_recalibrated": 14,
+    "purge_rate_pct": 35.9,
+    "purged_by_rule": {
+      "R1": 111,
+      "R2": 36,
+      "R3": 1
+    },
+    "shards_calibrated": 12,
+    "round1_purged_count": 20,
+    "round1_recalibrated_count": 7
+  },
+  "calibration_v3": {
+    "round2_audited": 30,
+    "before_claims": 264,
+    "after_claims": 250,
+    "purged_count": 14,
+    "recalibrated_count": 44,
+    "total_purged": 14,
+    "total_recalibrated": 44,
+    "purge_rate_pct": 5.3,
+    "purged_by_rule": {
+      "R1+": 14
+    },
+    "recalibrated_by_direction": {
+      "upgraded_to_confirmed": 29,
+      "downgraded_to_refuted": 12,
+      "deferred_to_pending": 3
+    },
+    "pc_before": 99,
+    "pc_after": 45,
+    "pc_reduction_pct": 54.5,
+    "pc_share_total_pct": 18.0,
+    "pc_share_resolved_pct": 20.9,
+    "verdict_counts": {
+      "confirmed": 120,
+      "partially_confirmed": 45,
+      "refuted": 50,
+      "contested": 5,
+      "pending": 30
+    },
+    "shards_calibrated": 12,
+    "round2_flagged_total": 11,
+    "round2_purged_count": 3,
+    "round2_recalibrated_count": 8
+  },
+  "calibration_v3_1": {
+    "round3_audited": 30,
+    "round3_human_agreed": 25,
+    "round3_blind_accuracy_pct": 83.0,
+    "v3_baseline_claims": 250,
+    "post_v3_1_claims": 249,
+    "live_corpus_claims": 815,
+    "purged_count": 1,
+    "recalibrated_count": 4,
+    "total_purged": 1,
+    "total_recalibrated": 4,
+    "total_fixes": 5,
+    "purged_by_rule": {
+      "R2": 1
+    },
+    "shards_calibrated": 4,
+    "round3_flagged_total": 5,
+    "round3_purged_count": 1,
+    "round3_recalibrated_count": 4,
+    "verdict_counts": {
+      "confirmed": 364,
+      "partially_confirmed": 72,
+      "refuted": 174,
+      "contested": 12,
+      "pending": 193
+    }
+  },
+  "calibration_v4_r7": {
+    "before_wave5_7_claims": 413,
+    "after_wave5_7_claims": 345,
+    "before_corpus_claims": 736,
+    "after_corpus_claims": 815,
+    "purged_count": 68,
+    "total_purged": 68,
+    "recalibrated_count": 0,
+    "total_recalibrated": 0,
+    "purge_rate_wave5_7_pct": 16.5,
+    "purged_by_rule": {
+      "R7a": 4,
+      "R7b": 64
+    },
+    "shards_calibrated": 8,
+    "adversarial_misses_added": 12,
+    "adversarial_verdict_counts": {
+      "refuted": 10,
+      "contested": 2
+    },
+    "wave9_new_claims_added": 147,
+    "wave9_by_shard": {
+      "datasets/wave9_2026_us_deep": 55,
+      "datasets/wave9_adversarial_misses": 12,
+      "datasets/wave9_cn_deep_podcasts": 40,
+      "datasets/wave9_x_yt_harvest": 40
+    },
+    "verdict_counts": {
+      "confirmed": 364,
+      "partially_confirmed": 72,
+      "refuted": 174,
+      "contested": 12,
+      "pending": 193
+    }
+  },
+  "recall_benchmark": {
+    "precision_history": {
+      "total_blind_audited": 110,
+      "v3_1_fixes_applied": 5,
+      "rounds": [
+        {
+          "round": 1,
+          "label_en": "Round 1 (Baseline v1)",
+          "label_zh": "第 1 轮盲测（基线 v1）",
+          "audited_claims": 50,
+          "agreed_claims": 23,
+          "accuracy_pct": 46.0,
+          "flagged_claims": 27,
+          "calibration_version": "v2"
+        },
+        {
+          "round": 2,
+          "label_en": "Round 2 (Post-v2 R1-R5 Purge)",
+          "label_zh": "第 2 轮盲测（v2 五条铁律清洗后）",
+          "audited_claims": 30,
+          "agreed_claims": 19,
+          "accuracy_pct": 63.0,
+          "flagged_claims": 11,
+          "calibration_version": "v3"
+        },
+        {
+          "round": 3,
+          "label_en": "Round 3 (Post-v3 Anti-0.5 Hedging)",
+          "label_zh": "第 3 轮终验（v3 反骑墙校准后）",
+          "audited_claims": 30,
+          "agreed_claims": 25,
+          "accuracy_pct": 83.0,
+          "flagged_claims": 5,
+          "calibration_version": "v3.1"
+        }
+      ]
+    },
+    "tier1_coverage": {
+      "total_tier1_persons": 32,
+      "qualified_tier1_persons": 32,
+      "tier1_qualified_pct": 100.0,
+      "min_resolved_among_tier1": 7,
+      "under_5_entity_ids": [],
+      "sample_tier_counts": {
+        "core_10": 25,
+        "mid_5_9": 17,
+        "early_lt5": 135
+      }
+    },
+    "sample_tier_counts": {
+      "core_10": 25,
+      "mid_5_9": 17,
+      "early_lt5": 135
+    },
+    "iconic_recall": {
+      "present": true,
+      "total_items": 108,
+      "policy_eligible": 100,
+      "captured": 100,
+      "recall_pct": 100.0,
+      "missed_gap": 0,
+      "us_global_eligible": 50,
+      "us_global_captured": 50,
+      "us_global_recall_pct": 100.0,
+      "cn_eligible": 50,
+      "cn_captured": 50,
+      "cn_recall_pct": 100.0,
+      "policy_excluded_controls": 8,
+      "policy_excluded_clean": 8,
+      "policy_exclusion_compliance_pct": 100.0,
+      "polarity_breakdown_eligible": {
+        "miss": 21,
+        "pending": 16,
+        "hit": 50,
+        "mixed": 13
+      },
+      "unique_leaders_covered": 28,
+      "neutral_external_sources": [
+        "https://timelines.issarice.com/wiki/Timeline_of_AI_timelines",
+        "https://howcloseisagi.com/",
+        "https://aiimpacts.org/ai-timeline-surveys/",
+        "https://en.wikipedia.org/",
+        "https://elonmusk.today/",
+        "https://www.dwarkesh.com/",
+        "https://lexfridman.com/",
+        "https://hub.baai.ac.cn/"
+      ]
+    },
+    "document_extraction_recall": {
+      "present": true,
+      "total_documents": 10,
+      "us_documents": 5,
+      "cn_documents": 5,
+      "total_gold_eligible": 49,
+      "captured": 49,
+      "recall_pct": 100.0,
+      "missed_extraction": 0,
+      "us_gold_eligible": 24,
+      "us_captured": 24,
+      "us_recall_pct": 100.0,
+      "cn_gold_eligible": 25,
+      "cn_captured": 25,
+      "cn_recall_pct": 100.0,
+      "noise_excluded_r1_r2": 23,
+      "noise_rejected_clean": 23,
+      "noise_rejection_rate_pct": 100.0
+    }
+  },
+  "datasets": [
+    {
+      "dataset": "poc/us",
+      "raw_sources": 11,
+      "claims": 11,
+      "verifications": 11,
+      "quotes_passed": 11,
+      "hashes_verified": 11
+    },
+    {
+      "dataset": "poc/cn",
+      "raw_sources": 14,
+      "claims": 10,
+      "verifications": 10,
+      "quotes_passed": 10,
+      "hashes_verified": 14
+    },
+    {
+      "dataset": "datasets/tier1_us",
+      "raw_sources": 25,
+      "claims": 25,
+      "verifications": 25,
+      "quotes_passed": 25,
+      "hashes_verified": 25
+    },
+    {
+      "dataset": "datasets/tier1_cn",
+      "raw_sources": 23,
+      "claims": 25,
+      "verifications": 25,
+      "quotes_passed": 25,
+      "hashes_verified": 23
+    },
+    {
+      "dataset": "datasets/wave2_cn_leaders",
+      "raw_sources": 37,
+      "claims": 30,
+      "verifications": 30,
+      "quotes_passed": 30,
+      "hashes_verified": 37
+    },
+    {
+      "dataset": "datasets/wave2_official_labs",
+      "raw_sources": 48,
+      "claims": 6,
+      "verifications": 6,
+      "quotes_passed": 6,
+      "hashes_verified": 48
+    },
+    {
+      "dataset": "datasets/wave2_us_execs",
+      "raw_sources": 32,
+      "claims": 20,
+      "verifications": 20,
+      "quotes_passed": 20,
+      "hashes_verified": 32
+    },
+    {
+      "dataset": "datasets/wave2_us_sci_vc",
+      "raw_sources": 38,
+      "claims": 22,
+      "verifications": 22,
+      "quotes_passed": 22,
+      "hashes_verified": 38
+    },
+    {
+      "dataset": "datasets/wave3_antibias_2022_2025",
+      "raw_sources": 44,
+      "claims": 30,
+      "verifications": 30,
+      "quotes_passed": 30,
+      "hashes_verified": 44
+    },
+    {
+      "dataset": "datasets/wave3_tier2_blogs",
+      "raw_sources": 38,
+      "claims": 5,
+      "verifications": 5,
+      "quotes_passed": 5,
+      "hashes_verified": 38
+    },
+    {
+      "dataset": "datasets/wave3_tier2_cn",
+      "raw_sources": 39,
+      "claims": 35,
+      "verifications": 35,
+      "quotes_passed": 35,
+      "hashes_verified": 39
+    },
+    {
+      "dataset": "datasets/wave3_tier2_us",
+      "raw_sources": 44,
+      "claims": 30,
+      "verifications": 30,
+      "quotes_passed": 30,
+      "hashes_verified": 44
+    },
+    {
+      "dataset": "datasets/wave4_recall_cn",
+      "raw_sources": 16,
+      "claims": 21,
+      "verifications": 21,
+      "quotes_passed": 21,
+      "hashes_verified": 16
+    },
+    {
+      "dataset": "datasets/wave4_recall_us_a",
+      "raw_sources": 21,
+      "claims": 25,
+      "verifications": 25,
+      "quotes_passed": 25,
+      "hashes_verified": 21
+    },
+    {
+      "dataset": "datasets/wave4_recall_us_b",
+      "raw_sources": 20,
+      "claims": 28,
+      "verifications": 28,
+      "quotes_passed": 28,
+      "hashes_verified": 20
+    },
+    {
+      "dataset": "datasets/wave5_exhaust_cn",
+      "raw_sources": 22,
+      "claims": 38,
+      "verifications": 38,
+      "quotes_passed": 38,
+      "hashes_verified": 22
+    },
+    {
+      "dataset": "datasets/wave5_exhaust_us_a",
+      "raw_sources": 14,
+      "claims": 39,
+      "verifications": 39,
+      "quotes_passed": 39,
+      "hashes_verified": 14
+    },
+    {
+      "dataset": "datasets/wave5_exhaust_us_b",
+      "raw_sources": 17,
+      "claims": 44,
+      "verifications": 44,
+      "quotes_passed": 44,
+      "hashes_verified": 17
+    },
+    {
+      "dataset": "datasets/wave6_longform_cn",
+      "raw_sources": 27,
+      "claims": 40,
+      "verifications": 40,
+      "quotes_passed": 40,
+      "hashes_verified": 27
+    },
+    {
+      "dataset": "datasets/wave6_longform_us_a",
+      "raw_sources": 17,
+      "claims": 40,
+      "verifications": 40,
+      "quotes_passed": 40,
+      "hashes_verified": 17
+    },
+    {
+      "dataset": "datasets/wave6_longform_us_b",
+      "raw_sources": 28,
+      "claims": 34,
+      "verifications": 34,
+      "quotes_passed": 34,
+      "hashes_verified": 28
+    },
+    {
+      "dataset": "datasets/wave7_tier2_cn",
+      "raw_sources": 36,
+      "claims": 49,
+      "verifications": 49,
+      "quotes_passed": 49,
+      "hashes_verified": 36
+    },
+    {
+      "dataset": "datasets/wave7_tier2_us_x",
+      "raw_sources": 45,
+      "claims": 61,
+      "verifications": 61,
+      "quotes_passed": 61,
+      "hashes_verified": 45
+    },
+    {
+      "dataset": "datasets/wave9_2026_us_deep",
+      "raw_sources": 37,
+      "claims": 55,
+      "verifications": 55,
+      "quotes_passed": 55,
+      "hashes_verified": 37
+    },
+    {
+      "dataset": "datasets/wave9_adversarial_misses",
+      "raw_sources": 11,
+      "claims": 12,
+      "verifications": 12,
+      "quotes_passed": 12,
+      "hashes_verified": 11
+    },
+    {
+      "dataset": "datasets/wave9_cn_deep_podcasts",
+      "raw_sources": 32,
+      "claims": 40,
+      "verifications": 40,
+      "quotes_passed": 40,
+      "hashes_verified": 32
+    },
+    {
+      "dataset": "datasets/wave9_x_yt_harvest",
+      "raw_sources": 36,
+      "claims": 40,
+      "verifications": 40,
+      "quotes_passed": 40,
+      "hashes_verified": 36
+    }
+  ]
+}

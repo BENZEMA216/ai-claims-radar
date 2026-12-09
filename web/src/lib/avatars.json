@@ -1,0 +1,897 @@
+{
+  "ent_liang_wenfeng": {
+    "src": "/avatars/ent_liang_wenfeng.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_sam_altman": {
+    "src": "/avatars/ent_sam_altman.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_dario_amodei": {
+    "src": "/avatars/ent_dario_amodei.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_openai": {
+    "src": "/avatars/ent_openai.png",
+    "kind": "logo",
+    "source": "github.com/openai"
+  },
+  "ent_anthropic": {
+    "src": "/avatars/ent_anthropic.png",
+    "kind": "logo",
+    "source": "github.com/anthropics"
+  },
+  "ent_robin_li": {
+    "src": "/avatars/ent_robin_li.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_zhu_xiaohu": {
+    "src": "/avatars/ent_zhu_xiaohu.jpg",
+    "kind": "portrait",
+    "source": "gsrventuresglobal.com"
+  },
+  "ent_wang_xingxing": {
+    "src": "/avatars/ent_wang_xingxing.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_qwen": {
+    "src": "/avatars/ent_qwen.png",
+    "kind": "logo",
+    "source": "github.com/QwenLM"
+  },
+  "ent_demis_hassabis": {
+    "src": "/avatars/ent_demis_hassabis.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_jensen_huang": {
+    "src": "/avatars/ent_jensen_huang.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_jeff_dean": {
+    "src": "/avatars/ent_jeff_dean.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_yann_lecun": {
+    "src": "/avatars/ent_yann_lecun.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_zhang_peng": {
+    "src": "/avatars/ent_zhang_peng.jpg",
+    "kind": "portrait",
+    "source": "ml-summit.org"
+  },
+  "ent_andrej_karpathy": {
+    "src": "/avatars/ent_andrej_karpathy.jpg",
+    "kind": "portrait",
+    "source": "karpathy.ai"
+  },
+  "ent_yang_zhilin": {
+    "src": "/avatars/ent_yang_zhilin.jpg",
+    "kind": "portrait",
+    "source": "forbesmiddleeast.com"
+  },
+  "ent_deepseek": {
+    "src": "/avatars/ent_deepseek.png",
+    "kind": "logo",
+    "source": "github.com/deepseek-ai"
+  },
+  "ent_donald_trump": {
+    "src": "/avatars/ent_donald_trump.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_wang_xiaochuan": {
+    "src": "/avatars/ent_wang_xiaochuan.jpg",
+    "kind": "portrait",
+    "source": "techcrunch.com"
+  },
+  "ent_wu_yongming": {
+    "src": "/avatars/ent_wu_yongming.jpg",
+    "kind": "portrait",
+    "source": "alibabagroup.com"
+  },
+  "ent_yan_junjie": {
+    "src": "/avatars/ent_yan_junjie.jpg",
+    "kind": "portrait",
+    "source": "forbes.com"
+  },
+  "ent_google_deepmind": {
+    "src": "/avatars/ent_google_deepmind.png",
+    "kind": "logo",
+    "source": "github.com/google-deepmind"
+  },
+  "ent_elon_musk": {
+    "src": "/avatars/ent_elon_musk.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_kai_fu_lee": {
+    "src": "/avatars/ent_kai_fu_lee.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_google_ai": {
+    "src": "/avatars/ent_google_ai.png",
+    "kind": "logo",
+    "source": "github.com/google"
+  },
+  "ent_meta_ai": {
+    "src": "/avatars/ent_meta_ai.png",
+    "kind": "logo",
+    "source": "github.com/meta-llama"
+  },
+  "ent_xai": {
+    "src": "/avatars/ent_xai.png",
+    "kind": "logo",
+    "source": "github.com/xai-org"
+  },
+  "ent_nvidia": {
+    "src": "/avatars/ent_nvidia.png",
+    "kind": "logo",
+    "source": "github.com/NVIDIA"
+  },
+  "ent_microsoft_ai": {
+    "src": "/avatars/ent_microsoft_ai.png",
+    "kind": "logo",
+    "source": "github.com/microsoft"
+  },
+  "ent_thinking_machines": {
+    "src": "/avatars/ent_thinking_machines.png",
+    "kind": "logo",
+    "source": "github.com/thinking-machines-lab"
+  },
+  "ent_mistral": {
+    "src": "/avatars/ent_mistral.png",
+    "kind": "logo",
+    "source": "github.com/mistralai"
+  },
+  "ent_bytedance_seed": {
+    "src": "/avatars/ent_bytedance_seed.png",
+    "kind": "logo",
+    "source": "github.com/ByteDance-Seed"
+  },
+  "ent_moonshot_kimi": {
+    "src": "/avatars/ent_moonshot_kimi.png",
+    "kind": "logo",
+    "source": "github.com/MoonshotAI"
+  },
+  "ent_zhipu": {
+    "src": "/avatars/ent_zhipu.png",
+    "kind": "logo",
+    "source": "github.com/zai-org"
+  },
+  "ent_minimax": {
+    "src": "/avatars/ent_minimax.png",
+    "kind": "logo",
+    "source": "github.com/MiniMax-AI"
+  },
+  "ent_tencent_hunyuan": {
+    "src": "/avatars/ent_tencent_hunyuan.png",
+    "kind": "logo",
+    "source": "github.com/Tencent-Hunyuan"
+  },
+  "ent_satya_nadella": {
+    "src": "/avatars/ent_satya_nadella.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_sundar_pichai": {
+    "src": "/avatars/ent_sundar_pichai.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_mark_zuckerberg": {
+    "src": "/avatars/ent_mark_zuckerberg.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_alexandr_wang": {
+    "src": "/avatars/ent_alexandr_wang.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_lisa_su": {
+    "src": "/avatars/ent_lisa_su.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_ma_huateng": {
+    "src": "/avatars/ent_ma_huateng.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_liang_rubo": {
+    "src": "/avatars/ent_liang_rubo.jpg",
+    "kind": "portrait",
+    "source": "time.com"
+  },
+  "ent_ren_zhengfei": {
+    "src": "/avatars/ent_ren_zhengfei.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_lei_jun": {
+    "src": "/avatars/ent_lei_jun.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_ilya_sutskever": {
+    "src": "/avatars/ent_ilya_sutskever.jpg",
+    "kind": "portrait",
+    "source": "techcrunch.com"
+  },
+  "ent_fei_fei_li": {
+    "src": "/avatars/ent_fei_fei_li.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_geoffrey_hinton": {
+    "src": "/avatars/ent_geoffrey_hinton.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_yoshua_bengio": {
+    "src": "/avatars/ent_yoshua_bengio.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_marc_andreessen": {
+    "src": "/avatars/ent_marc_andreessen.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_masayoshi_son": {
+    "src": "/avatars/ent_masayoshi_son.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_aws_ml": {
+    "src": "/avatars/ent_aws_ml.png",
+    "kind": "logo",
+    "source": "github.com/aws"
+  },
+  "ent_apple_ml": {
+    "src": "/avatars/ent_apple_ml.png",
+    "kind": "logo",
+    "source": "github.com/apple"
+  },
+  "ent_cursor": {
+    "src": "/avatars/ent_cursor.png",
+    "kind": "logo",
+    "source": "github.com/cursor"
+  },
+  "ent_huggingface": {
+    "src": "/avatars/ent_huggingface.png",
+    "kind": "logo",
+    "source": "github.com/huggingface"
+  },
+  "ent_vercel": {
+    "src": "/avatars/ent_vercel.png",
+    "kind": "logo",
+    "source": "github.com/vercel"
+  },
+  "ent_stepfun": {
+    "src": "/avatars/ent_stepfun.png",
+    "kind": "logo",
+    "source": "github.com/stepfun-ai"
+  },
+  "ent_xiaomi_mimo": {
+    "src": "/avatars/ent_xiaomi_mimo.png",
+    "kind": "logo",
+    "source": "github.com/XiaomiMiMo"
+  },
+  "ent_baidu_ernie": {
+    "src": "/avatars/ent_baidu_ernie.png",
+    "kind": "logo",
+    "source": "ernie.baidu.com"
+  },
+  "ent_andy_jassy": {
+    "src": "/avatars/ent_andy_jassy.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_tim_cook": {
+    "src": "/avatars/ent_tim_cook.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_mustafa_suleyman": {
+    "src": "/avatars/ent_mustafa_suleyman.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_noam_shazeer": {
+    "src": "/avatars/ent_noam_shazeer.jpg",
+    "kind": "portrait",
+    "source": "techcrunch.com"
+  },
+  "ent_andrew_ng": {
+    "src": "/avatars/ent_andrew_ng.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_mira_murati": {
+    "src": "/avatars/ent_mira_murati.jpg",
+    "kind": "portrait",
+    "source": "time.com"
+  },
+  "ent_michael_truell": {
+    "src": "/avatars/ent_michael_truell.jpg",
+    "kind": "portrait",
+    "source": "humanx.co"
+  },
+  "ent_aravind_srinivas": {
+    "src": "/avatars/ent_aravind_srinivas.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_scott_wu": {
+    "src": "/avatars/ent_scott_wu.jpg",
+    "kind": "portrait",
+    "source": "ai.engineer"
+  },
+  "ent_amjad_masad": {
+    "src": "/avatars/ent_amjad_masad.jpg",
+    "kind": "portrait",
+    "source": "ai.engineer"
+  },
+  "ent_arthur_mensch": {
+    "src": "/avatars/ent_arthur_mensch.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_guillermo_rauch": {
+    "src": "/avatars/ent_guillermo_rauch.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_vinod_khosla": {
+    "src": "/avatars/ent_vinod_khosla.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_garry_tan": {
+    "src": "/avatars/ent_garry_tan.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_david_sacks": {
+    "src": "/avatars/ent_david_sacks.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_gary_marcus": {
+    "src": "/avatars/ent_gary_marcus.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_ben_thompson": {
+    "src": "/avatars/ent_ben_thompson.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_leopold_aschenbrenner": {
+    "src": "/avatars/ent_leopold_aschenbrenner.jpg",
+    "kind": "portrait",
+    "source": "forourposterity.com"
+  },
+  "ent_he_xiaopeng": {
+    "src": "/avatars/ent_he_xiaopeng.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_xu_zhijun": {
+    "src": "/avatars/ent_xu_zhijun.jpg",
+    "kind": "portrait",
+    "source": "huawei.com"
+  },
+  "ent_tang_jie": {
+    "src": "/avatars/ent_tang_jie.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_zhou_bowen": {
+    "src": "/avatars/ent_zhou_bowen.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_lin_junyang": {
+    "src": "/avatars/ent_lin_junyang.jpg",
+    "kind": "portrait",
+    "source": "ai.engineer"
+  },
+  "ent_yao_shunyu": {
+    "src": "/avatars/ent_yao_shunyu.jpg",
+    "kind": "portrait",
+    "source": "ysymyth.github.io"
+  },
+  "ent_wu_yonghui": {
+    "src": "/avatars/ent_wu_yonghui.jpg",
+    "kind": "portrait",
+    "source": "youtube.com/google-research"
+  },
+  "ent_zhu_wenjia": {
+    "src": "/avatars/ent_zhu_wenjia.jpg",
+    "kind": "portrait",
+    "source": "leiphone.com"
+  },
+  "ent_jiang_daxin": {
+    "src": "/avatars/ent_jiang_daxin.jpg",
+    "kind": "portrait",
+    "source": "adai.ai"
+  },
+  "ent_xiao_hong": {
+    "src": "/avatars/ent_xiao_hong.jpg",
+    "kind": "portrait",
+    "source": "chinatalk.media"
+  },
+  "ent_li_dahai": {
+    "src": "/avatars/ent_li_dahai.jpg",
+    "kind": "portrait",
+    "source": "ml-summit.org"
+  },
+  "ent_peng_zhihui": {
+    "src": "/avatars/ent_peng_zhihui.jpg",
+    "kind": "portrait",
+    "source": "thewirechina.com"
+  },
+  "ent_neil_shen": {
+    "src": "/avatars/ent_neil_shen.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_zhang_ying": {
+    "src": "/avatars/ent_zhang_ying.jpg",
+    "kind": "portrait",
+    "source": "forbes.com"
+  },
+  "ent_lu_qi": {
+    "src": "/avatars/ent_lu_qi.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_zhou_hongyi": {
+    "src": "/avatars/ent_zhou_hongyi.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_aidan_gomez": {
+    "src": "/avatars/ent_aidan_gomez.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_alex_karp": {
+    "src": "/avatars/ent_alex_karp.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_bill_gates": {
+    "src": "/avatars/ent_bill_gates.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_brett_adcock": {
+    "src": "/avatars/ent_brett_adcock.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_cc_wei": {
+    "src": "/avatars/ent_cc_wei.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_chen_yunji": {
+    "src": "/avatars/ent_chen_yunji.jpg",
+    "kind": "portrait",
+    "source": "ict.ac.cn"
+  },
+  "ent_cheng_yixiao": {
+    "src": "/avatars/ent_cheng_yixiao.jpg",
+    "kind": "portrait",
+    "source": "forbes.com"
+  },
+  "ent_chris_olah": {
+    "src": "/avatars/ent_chris_olah.jpg",
+    "kind": "portrait",
+    "source": "anthropic.com"
+  },
+  "ent_clement_delangue": {
+    "src": "/avatars/ent_clement_delangue.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_dai_wenyuan": {
+    "src": "/avatars/ent_dai_wenyuan.jpg",
+    "kind": "portrait",
+    "source": "globalyoungleadersdialogue.com"
+  },
+  "ent_daniel_kokotajlo": {
+    "src": "/avatars/ent_daniel_kokotajlo.jpg",
+    "kind": "portrait",
+    "source": "80000hours.org"
+  },
+  "ent_dwarkesh_patel": {
+    "src": "/avatars/ent_dwarkesh_patel.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_dylan_patel": {
+    "src": "/avatars/ent_dylan_patel.jpg",
+    "kind": "portrait",
+    "source": "substratemag.com"
+  },
+  "ent_e_weinan": {
+    "src": "/avatars/ent_e_weinan.jpg",
+    "kind": "portrait",
+    "source": "pku.edu.cn"
+  },
+  "ent_eliezer_yudkowsky": {
+    "src": "/avatars/ent_eliezer_yudkowsky.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_eric_schmidt": {
+    "src": "/avatars/ent_eric_schmidt.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_ethan_mollick": {
+    "src": "/avatars/ent_ethan_mollick.jpg",
+    "kind": "portrait",
+    "source": "wharton.upenn.edu"
+  },
+  "ent_francois_chollet": {
+    "src": "/avatars/ent_francois_chollet.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_fu_sheng": {
+    "src": "/avatars/ent_fu_sheng.jpg",
+    "kind": "portrait",
+    "source": "beyondexpo.com"
+  },
+  "ent_greg_brockman": {
+    "src": "/avatars/ent_greg_brockman.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_harry_shum": {
+    "src": "/avatars/ent_harry_shum.jpg",
+    "kind": "portrait",
+    "source": "hkust.edu.hk"
+  },
+  "ent_hock_tan": {
+    "src": "/avatars/ent_hock_tan.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_huang_tiejun": {
+    "src": "/avatars/ent_huang_tiejun.jpg",
+    "kind": "portrait",
+    "source": "pku.edu.cn"
+  },
+  "ent_jd_vance": {
+    "src": "/avatars/ent_jd_vance.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_jeff_bezos": {
+    "src": "/avatars/ent_jeff_bezos.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_ji_yichao": {
+    "src": "/avatars/ent_ji_yichao.jpg",
+    "kind": "portrait",
+    "source": "youtube.com"
+  },
+  "ent_jim_fan": {
+    "src": "/avatars/ent_jim_fan.jpg",
+    "kind": "portrait",
+    "source": "jimfan.me"
+  },
+  "ent_john_schulman": {
+    "src": "/avatars/ent_john_schulman.jpg",
+    "kind": "portrait",
+    "source": "joschu.net"
+  },
+  "ent_jurgen_schmidhuber": {
+    "src": "/avatars/ent_jurgen_schmidhuber.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_larry_ellison": {
+    "src": "/avatars/ent_larry_ellison.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_li_xiang": {
+    "src": "/avatars/ent_li_xiang.jpg",
+    "kind": "portrait",
+    "source": "forbes.com"
+  },
+  "ent_liu_qingfeng": {
+    "src": "/avatars/ent_liu_qingfeng.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_liu_zhiyuan": {
+    "src": "/avatars/ent_liu_zhiyuan.jpg",
+    "kind": "portrait",
+    "source": "tsinghua.edu.cn"
+  },
+  "ent_morris_chang": {
+    "src": "/avatars/ent_morris_chang.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_palmer_luckey": {
+    "src": "/avatars/ent_palmer_luckey.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_peter_thiel": {
+    "src": "/avatars/ent_peter_thiel.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_ray_kurzweil": {
+    "src": "/avatars/ent_ray_kurzweil.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_reid_hoffman": {
+    "src": "/avatars/ent_reid_hoffman.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_richard_sutton": {
+    "src": "/avatars/ent_richard_sutton.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_sergey_brin": {
+    "src": "/avatars/ent_sergey_brin.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_shane_legg": {
+    "src": "/avatars/ent_shane_legg.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_simon_willison": {
+    "src": "/avatars/ent_simon_willison.jpg",
+    "kind": "portrait",
+    "source": "github.com/simonw"
+  },
+  "ent_terence_tao": {
+    "src": "/avatars/ent_terence_tao.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_wang_he": {
+    "src": "/avatars/ent_wang_he.jpg",
+    "kind": "portrait",
+    "source": "galbot.com"
+  },
+  "ent_wang_huiwen": {
+    "src": "/avatars/ent_wang_huiwen.jpg",
+    "kind": "portrait",
+    "source": "yicaiglobal.com"
+  },
+  "ent_wang_jian": {
+    "src": "/avatars/ent_wang_jian.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_wang_xing": {
+    "src": "/avatars/ent_wang_xing.jpg",
+    "kind": "portrait",
+    "source": "forbes.com"
+  },
+  "ent_xu_li": {
+    "src": "/avatars/ent_xu_li.jpg",
+    "kind": "portrait",
+    "source": "sensetime.com"
+  },
+  "ent_yao_qizhi": {
+    "src": "/avatars/ent_yao_qizhi.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_yin_qi": {
+    "src": "/avatars/ent_yin_qi.jpg",
+    "kind": "portrait",
+    "source": "forbes.com"
+  },
+  "ent_zhang_jianzhong": {
+    "src": "/avatars/ent_zhang_jianzhong.jpg",
+    "kind": "portrait",
+    "source": "gsm.pku.edu.cn"
+  },
+  "ent_zhang_yaqin": {
+    "src": "/avatars/ent_zhang_yaqin.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_zhang_yiming": {
+    "src": "/avatars/ent_zhang_yiming.jpg",
+    "kind": "portrait",
+    "source": "forbes.com"
+  },
+  "ent_zhou_jingren": {
+    "src": "/avatars/ent_zhou_jingren.jpg",
+    "kind": "portrait",
+    "source": "caiml.org"
+  },
+  "ent_zhu_songchun": {
+    "src": "/avatars/ent_zhu_songchun.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_ali_ghodsi": {
+    "src": "/avatars/ent_ali_ghodsi.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_ashish_vaswani": {
+    "src": "/avatars/ent_ashish_vaswani.jpg",
+    "kind": "portrait",
+    "source": "montgomerysummit.com"
+  },
+  "ent_ben_horowitz": {
+    "src": "/avatars/ent_ben_horowitz.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_bill_dally": {
+    "src": "/avatars/ent_bill_dally.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_boris_cherny": {
+    "src": "/avatars/ent_boris_cherny.jpg",
+    "kind": "portrait",
+    "source": "github.com/bcherny"
+  },
+  "ent_bret_taylor": {
+    "src": "/avatars/ent_bret_taylor.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_chamath_palihapitiya": {
+    "src": "/avatars/ent_chamath_palihapitiya.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_chen_danqi": {
+    "src": "/avatars/ent_chen_danqi.jpg",
+    "kind": "portrait",
+    "source": "cs.princeton.edu"
+  },
+  "ent_chen_tianshi": {
+    "src": "/avatars/ent_chen_tianshi.jpg",
+    "kind": "portrait",
+    "source": "forbes.com"
+  },
+  "ent_cristobal_valenzuela": {
+    "src": "/avatars/ent_cristobal_valenzuela.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_daniela_amodei": {
+    "src": "/avatars/ent_daniela_amodei.jpg",
+    "kind": "portrait",
+    "source": "forbes.com"
+  },
+  "ent_elad_gil": {
+    "src": "/avatars/ent_elad_gil.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_frank_wang": {
+    "src": "/avatars/ent_frank_wang.jpg",
+    "kind": "portrait",
+    "source": "forbes.com"
+  },
+  "ent_gai_kun": {
+    "src": "/avatars/ent_gai_kun.jpg",
+    "kind": "portrait",
+    "source": "finance.sina.com.cn"
+  },
+  "ent_georgi_gerganov": {
+    "src": "/avatars/ent_georgi_gerganov.jpg",
+    "kind": "portrait",
+    "source": "github.com/ggerganov"
+  },
+  "ent_he_kaiming": {
+    "src": "/avatars/ent_he_kaiming.jpg",
+    "kind": "portrait",
+    "source": "csail.mit.edu"
+  },
+  "ent_huang_xiaohuang": {
+    "src": "/avatars/ent_huang_xiaohuang.jpg",
+    "kind": "portrait",
+    "source": "baijiahao.baidu.com"
+  },
+  "ent_jack_ma": {
+    "src": "/avatars/ent_jack_ma.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_jakub_pachocki": {
+    "src": "/avatars/ent_jakub_pachocki.jpg",
+    "kind": "portrait",
+    "source": "wikimedia.org"
+  },
+  "ent_jonathan_ross": {
+    "src": "/avatars/ent_jonathan_ross.jpg",
+    "kind": "portrait",
+    "source": "kisacoresearch.com"
+  },
+  "ent_liu_dayiheng": {
+    "src": "/avatars/ent_liu_dayiheng.jpg",
+    "kind": "portrait",
+    "source": "liudayiheng.github.io"
+  },
+  "ent_liu_qin": {
+    "src": "/avatars/ent_liu_qin.jpg",
+    "kind": "portrait",
+    "source": "forbes.com"
+  },
+  "ent_luo_fuli": {
+    "src": "/avatars/ent_luo_fuli.jpg",
+    "kind": "portrait",
+    "source": "mbd.baidu.com"
+  },
+  "ent_mark_chen": {
+    "src": "/avatars/ent_mark_chen.jpg",
+    "kind": "portrait",
+    "source": "aiconference.com"
+  },
+  "ent_oriol_vinyals": {
+    "src": "/avatars/ent_oriol_vinyals.jpg",
+    "kind": "portrait",
+    "source": "alphaxiv.org"
+  },
+  "ent_saining_xie": {
+    "src": "/avatars/ent_saining_xie.jpg",
+    "kind": "portrait",
+    "source": "sainingxie.com"
+  },
+  "ent_sarah_guo": {
+    "src": "/avatars/ent_sarah_guo.jpg",
+    "kind": "portrait",
+    "source": "forbes.com"
+  },
+  "ent_su_jianlin": {
+    "src": "/avatars/ent_su_jianlin.jpg",
+    "kind": "portrait",
+    "source": "spaces.ac.cn"
+  },
+  "ent_varun_mohan": {
+    "src": "/avatars/ent_varun_mohan.jpg",
+    "kind": "portrait",
+    "source": "opensphere.ai"
+  },
+  "ent_yuandong_tian": {
+    "src": "/avatars/ent_yuandong_tian.jpg",
+    "kind": "portrait",
+    "source": "yuandong-tian.com"
+  },
+  "ent_zhu_qiuguo": {
+    "src": "/avatars/ent_zhu_qiuguo.jpg",
+    "kind": "portrait",
+    "source": "finance.sina.com.cn"
+  }
+}

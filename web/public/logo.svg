@@ -1,0 +1,7 @@
+<svg width="184" height="32" viewBox="0 0 184 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="184" height="32" fill="#0C0C0C"/>
+  <text x="12" y="21.5" font-family="'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace" font-size="16" letter-spacing="-0.02em">
+    <tspan fill="#737373" font-weight="400">ai </tspan><tspan fill="#FFFFFF" font-weight="600">claims</tspan><tspan fill="#737373" font-weight="400"> radar</tspan>
+  </text>
+  <rect x="163" y="18" width="4" height="4" fill="#FFFFFF"/>
+</svg>

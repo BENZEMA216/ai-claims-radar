@@ -1,0 +1,351 @@
+{
+  "name": "AI Claims Radar Public Bundle",
+  "methodology_version": "v1.0",
+  "as_of_date": "2026-12-06",
+  "built_at": "2026-12-08T19:08:34Z",
+  "min_sample_threshold": 5,
+  "datasets_included": [
+    {
+      "dataset": "poc/us",
+      "raw_sources": 11,
+      "claims": 11,
+      "verifications": 11,
+      "quotes_passed": 11,
+      "hashes_verified": 11
+    },
+    {
+      "dataset": "poc/cn",
+      "raw_sources": 14,
+      "claims": 10,
+      "verifications": 10,
+      "quotes_passed": 10,
+      "hashes_verified": 14
+    },
+    {
+      "dataset": "datasets/tier1_us",
+      "raw_sources": 25,
+      "claims": 25,
+      "verifications": 25,
+      "quotes_passed": 25,
+      "hashes_verified": 25
+    },
+    {
+      "dataset": "datasets/tier1_cn",
+      "raw_sources": 23,
+      "claims": 25,
+      "verifications": 25,
+      "quotes_passed": 25,
+      "hashes_verified": 23
+    },
+    {
+      "dataset": "datasets/wave2_cn_leaders",
+      "raw_sources": 37,
+      "claims": 30,
+      "verifications": 30,
+      "quotes_passed": 30,
+      "hashes_verified": 37
+    },
+    {
+      "dataset": "datasets/wave2_official_labs",
+      "raw_sources": 48,
+      "claims": 6,
+      "verifications": 6,
+      "quotes_passed": 6,
+      "hashes_verified": 48
+    },
+    {
+      "dataset": "datasets/wave2_us_execs",
+      "raw_sources": 32,
+      "claims": 20,
+      "verifications": 20,
+      "quotes_passed": 20,
+      "hashes_verified": 32
+    },
+    {
+      "dataset": "datasets/wave2_us_sci_vc",
+      "raw_sources": 38,
+      "claims": 22,
+      "verifications": 22,
+      "quotes_passed": 22,
+      "hashes_verified": 38
+    },
+    {
+      "dataset": "datasets/wave3_antibias_2022_2025",
+      "raw_sources": 44,
+      "claims": 30,
+      "verifications": 30,
+      "quotes_passed": 30,
+      "hashes_verified": 44
+    },
+    {
+      "dataset": "datasets/wave3_tier2_blogs",
+      "raw_sources": 38,
+      "claims": 5,
+      "verifications": 5,
+      "quotes_passed": 5,
+      "hashes_verified": 38
+    },
+    {
+      "dataset": "datasets/wave3_tier2_cn",
+      "raw_sources": 39,
+      "claims": 35,
+      "verifications": 35,
+      "quotes_passed": 35,
+      "hashes_verified": 39
+    },
+    {
+      "dataset": "datasets/wave3_tier2_us",
+      "raw_sources": 44,
+      "claims": 30,
+      "verifications": 30,
+      "quotes_passed": 30,
+      "hashes_verified": 44
+    },
+    {
+      "dataset": "datasets/wave4_recall_cn",
+      "raw_sources": 16,
+      "claims": 21,
+      "verifications": 21,
+      "quotes_passed": 21,
+      "hashes_verified": 16
+    },
+    {
+      "dataset": "datasets/wave4_recall_us_a",
+      "raw_sources": 21,
+      "claims": 25,
+      "verifications": 25,
+      "quotes_passed": 25,
+      "hashes_verified": 21
+    },
+    {
+      "dataset": "datasets/wave4_recall_us_b",
+      "raw_sources": 20,
+      "claims": 28,
+      "verifications": 28,
+      "quotes_passed": 28,
+      "hashes_verified": 20
+    },
+    {
+      "dataset": "datasets/wave5_exhaust_cn",
+      "raw_sources": 22,
+      "claims": 38,
+      "verifications": 38,
+      "quotes_passed": 38,
+      "hashes_verified": 22
+    },
+    {
+      "dataset": "datasets/wave5_exhaust_us_a",
+      "raw_sources": 14,
+      "claims": 39,
+      "verifications": 39,
+      "quotes_passed": 39,
+      "hashes_verified": 14
+    },
+    {
+      "dataset": "datasets/wave5_exhaust_us_b",
+      "raw_sources": 17,
+      "claims": 44,
+      "verifications": 44,
+      "quotes_passed": 44,
+      "hashes_verified": 17
+    },
+    {
+      "dataset": "datasets/wave6_longform_cn",
+      "raw_sources": 27,
+      "claims": 40,
+      "verifications": 40,
+      "quotes_passed": 40,
+      "hashes_verified": 27
+    },
+    {
+      "dataset": "datasets/wave6_longform_us_a",
+      "raw_sources": 17,
+      "claims": 40,
+      "verifications": 40,
+      "quotes_passed": 40,
+      "hashes_verified": 17
+    },
+    {
+      "dataset": "datasets/wave6_longform_us_b",
+      "raw_sources": 28,
+      "claims": 34,
+      "verifications": 34,
+      "quotes_passed": 34,
+      "hashes_verified": 28
+    },
+    {
+      "dataset": "datasets/wave7_tier2_cn",
+      "raw_sources": 36,
+      "claims": 49,
+      "verifications": 49,
+      "quotes_passed": 49,
+      "hashes_verified": 36
+    },
+    {
+      "dataset": "datasets/wave7_tier2_us_x",
+      "raw_sources": 45,
+      "claims": 61,
+      "verifications": 61,
+      "quotes_passed": 61,
+      "hashes_verified": 45
+    },
+    {
+      "dataset": "datasets/wave9_2026_us_deep",
+      "raw_sources": 37,
+      "claims": 55,
+      "verifications": 55,
+      "quotes_passed": 55,
+      "hashes_verified": 37
+    },
+    {
+      "dataset": "datasets/wave9_adversarial_misses",
+      "raw_sources": 11,
+      "claims": 12,
+      "verifications": 12,
+      "quotes_passed": 12,
+      "hashes_verified": 11
+    },
+    {
+      "dataset": "datasets/wave9_cn_deep_podcasts",
+      "raw_sources": 32,
+      "claims": 40,
+      "verifications": 40,
+      "quotes_passed": 40,
+      "hashes_verified": 32
+    },
+    {
+      "dataset": "datasets/wave9_x_yt_harvest",
+      "raw_sources": 36,
+      "claims": 40,
+      "verifications": 40,
+      "quotes_passed": 40,
+      "hashes_verified": 36
+    }
+  ],
+  "counts": {
+    "person_entities": 177,
+    "official_blogs": 25,
+    "total_tracked_entities": 202,
+    "total_claims": 815,
+    "total_verifications": 815,
+    "scored_entities": 177,
+    "qualified_entities": 42,
+    "claims_by_region": {
+      "CN": 296,
+      "US": 451,
+      "GLOBAL": 68
+    },
+    "verdict_breakdown": {
+      "confirmed": 364,
+      "partially_confirmed": 72,
+      "refuted": 174,
+      "contested": 12,
+      "pending": 193
+    },
+    "top_topics": {
+      "business_model": 128,
+      "scaling_laws": 116,
+      "agents": 116,
+      "compute_infra": 111,
+      "agi_timeline": 68,
+      "reasoning_models": 63,
+      "robotics": 61,
+      "us_cn_competition": 60,
+      "ai_safety": 59,
+      "enterprise_ai": 58,
+      "architecture": 58,
+      "foundation_models": 50,
+      "open_vs_closed": 47,
+      "embodied_ai": 42,
+      "coding_automation": 39,
+      "ai_infrastructure": 32,
+      "multimodal": 32,
+      "ai_governance": 31,
+      "china_ai": 31,
+      "commercialization": 31,
+      "ai_economics": 31,
+      "labor_market": 30,
+      "consumer_ai": 29,
+      "ai_agents": 27,
+      "autonomous_driving": 27
+    },
+    "tier1_persons_total": 32,
+    "tier1_persons_qualified": 32,
+    "sample_tier_counts": {
+      "core_10": 25,
+      "mid_5_9": 17,
+      "early_lt5": 135
+    }
+  },
+  "quality_gates": {
+    "schema_validation": "PASS",
+    "referential_integrity": "PASS",
+    "quotes_verified": "815/815",
+    "quotes_verified_pct": 100.0,
+    "sha256_verified": "772/772",
+    "sha256_verified_pct": 100.0,
+    "stage3_dedup_audit": {
+      "input_claims": 815,
+      "potential_duplicate_pairs": 0,
+      "stance_flip_candidates": 7
+    },
+    "review_queue_count": 5,
+    "r6_anti_hedging": {
+      "passed": true,
+      "rule": "R6",
+      "reason_code": null,
+      "total_verifications": 815,
+      "resolved_count": 610,
+      "partially_confirmed_count": 72,
+      "pc_share_total_pct": 8.83,
+      "pc_share_resolved_pct": 11.8,
+      "max_pc_share_resolved_pct": 25.0,
+      "max_pc_share_total_pct": 22.0,
+      "verdict_counts": {
+        "confirmed": 364,
+        "partially_confirmed": 72,
+        "refuted": 174,
+        "contested": 12,
+        "pending": 193
+      },
+      "premature_deadline_pc_ids": [
+        "clm_w3cn2_xiao_2025_03_model_commoditization",
+        "clm_w3cn2_shen_2024_10_enterprise_agent_wisdom",
+        "clm_w3cn2_lin_2026_03_agentic_thinking_env_moat",
+        "clm_openai_2025_01_stargate_500b"
+      ],
+      "violations": []
+    }
+  },
+  "firewall": {
+    "zone": "public_fair_use",
+    "raw_full_text_exposed": false,
+    "private_archive_fields_stripped": true,
+    "stripped_field_count": 8,
+    "fair_use_quote_ceiling_chars": 1500,
+    "post_write_audit": {
+      "passed": true,
+      "files_scanned": [
+        "audit_round2_30.json",
+        "audit_round3_30.json",
+        "audit_round4_50.json",
+        "calibration_v2.json",
+        "calibration_v3.json",
+        "calibration_v3_1.json",
+        "calibration_v4_r7.json",
+        "claims.json",
+        "coverage_ledger.json",
+        "entities.json",
+        "llms.txt",
+        "metadata.json",
+        "official_blogs.json",
+        "recall_benchmark.json",
+        "scorecards.json",
+        "verifications.json"
+      ],
+      "guarded_shard_count": 27,
+      "violation_count": 0,
+      "violations": []
+    }
+  }
+}

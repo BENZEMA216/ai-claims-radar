@@ -1,0 +1,411 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-claims-radar.local/schemas/entities.schema.json",
+  "title": "AI Claims Radar — Entities Schema",
+  "description": "Canonical schema for tracked AI figures (persons) and official AI labs/organizations across US, China, and Global ecosystems (2022-11 to 2026-12). Supports validating either a single Entity object or an array of Entity objects.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/Entity"
+    },
+    {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/Entity"
+      }
+    }
+  ],
+  "$defs": {
+    "IsoDateOrPartial": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$",
+      "description": "ISO date YYYY-MM-DD, YYYY-MM, YYYY, or null if open-ended/unknown."
+    },
+    "Affiliation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "org",
+        "role"
+      ],
+      "properties": {
+        "org": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Organization name."
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Role or title held at this organization."
+        },
+        "start_date": {
+          "$ref": "#/$defs/IsoDateOrPartial"
+        },
+        "end_date": {
+          "$ref": "#/$defs/IsoDateOrPartial"
+        },
+        "is_current": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "Channel": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "platform",
+        "handle_or_url",
+        "acquisition_mode"
+      ],
+      "properties": {
+        "platform": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Channel platform identifier (e.g., official_blog, x, youtube, podcast, latepost, waves, 36kr, wechat, github, substack, zhihu, weibo, personal_blog, media_interview, policy_archive)."
+        },
+        "handle_or_url": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Verified account handle (e.g., @darioamodei) or canonical URL."
+        },
+        "acquisition_mode": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Primary backend acquisition pipeline (e.g., rss, http_scrape, sitemap, ego_lite_browser, youtube_transcript, podcast_transcript, github_api, media_mirror, wayback_archive, manual_archive, search_index)."
+        },
+        "language": {
+          "type": "string",
+          "description": "Primary language of this channel (e.g., en, zh, bilingual)."
+        },
+        "verified": {
+          "type": "boolean",
+          "description": "Whether the handle or URL was verified against live sources."
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "SelectionMetrics": {
+      "type": "object",
+      "additionalProperties": true,
+      "description": "Objective selection metrics across 3 power/attention dimensions plus Public Discourse Gate.",
+      "properties": {
+        "search_mindshare": {
+          "oneOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "object",
+              "properties": {
+                "google_trends_score": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "cn_search_index_score": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "composite_score": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "tier": {
+                  "type": "string"
+                }
+              }
+            }
+          ],
+          "description": "Search & Mindshare score or tier (Google Trends / WeChat & Baidu Index)."
+        },
+        "compute_control_tier": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            }
+          ],
+          "description": "Compute Control tier reflecting cluster scale, chip supply, or AI Infra CapEx control."
+        },
+        "capital_influence_usd_b": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "description": "Estimated capital / valuation / AUM / CapEx influence in USD billions."
+        },
+        "public_discourse_gate_passed": {
+          "type": "boolean",
+          "description": "Whether entity has verifiable public AI claims between 2022-11 and 2026-12."
+        },
+        "rationale_zh": {
+          "type": "string"
+        },
+        "rationale_en": {
+          "type": "string"
+        }
+      }
+    },
+    "SelectionSignals": {
+      "type": "object",
+      "additionalProperties": true,
+      "description": "Tiered v1 candidate-pool selection signals used before full numeric metric hydration.",
+      "properties": {
+        "search_mindshare_tier": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            }
+          ]
+        },
+        "compute_control_tier": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            }
+          ]
+        },
+        "capital_allocation_tier": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            }
+          ]
+        },
+        "capital_influence_usd_b": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "public_discourse_gate_passed": {
+          "type": "boolean"
+        },
+        "rationale_zh": {
+          "type": "string"
+        },
+        "rationale_en": {
+          "type": "string"
+        }
+      }
+    },
+    "Entity": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "id",
+        "type",
+        "region",
+        "archetype",
+        "name_en",
+        "name_zh"
+      ],
+      "allOf": [
+        {
+          "anyOf": [
+            {
+              "required": [
+                "current_role_2026"
+              ]
+            },
+            {
+              "required": [
+                "current_role"
+              ]
+            }
+          ]
+        },
+        {
+          "anyOf": [
+            {
+              "required": [
+                "selection_metrics"
+              ]
+            },
+            {
+              "required": [
+                "selection_signals"
+              ]
+            }
+          ]
+        },
+        {
+          "anyOf": [
+            {
+              "required": [
+                "channels"
+              ]
+            },
+            {
+              "required": [
+                "primary_channels"
+              ]
+            }
+          ]
+        }
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(ent|org|blog)_[a-z0-9_-]+$",
+          "description": "Stable unique entity identifier (e.g., ent_jeff_dean, org_anthropic)."
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "person",
+            "organization"
+          ],
+          "description": "Whether the entity is an individual figure or an organization/lab."
+        },
+        "region": {
+          "type": "string",
+          "enum": [
+            "US",
+            "CN",
+            "GLOBAL"
+          ],
+          "description": "Primary ecosystem region."
+        },
+        "archetype": {
+          "type": "string",
+          "enum": [
+            "hyperscaler_silicon",
+            "frontier_scientist",
+            "star_startup",
+            "top_vc_capital",
+            "policy_political",
+            "analyst_contrarian",
+            "official_org"
+          ],
+          "description": "One of the 6 core individual archetypes or official_org for AI lab/company accounts."
+        },
+        "priority_tier": {
+          "type": "string",
+          "enum": [
+            "tier1",
+            "tier2",
+            "tier3"
+          ],
+          "description": "Acquisition & tracking priority tier (tier1 = top ~30 core figures/labs)."
+        },
+        "name_en": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Canonical English display name."
+        },
+        "name_zh": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Canonical Chinese display name."
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Alternate names, romanizations, or nicknames for cross-source entity resolution."
+        },
+        "current_role_2026": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Verified role/title as of late 2026."
+        },
+        "current_role": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Alias for current_role_2026."
+        },
+        "primary_org": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Primary organization as of late 2026."
+        },
+        "affiliations_history": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Affiliation"
+          },
+          "description": "Chronological career/org history (important for attributing claims made under prior affiliations)."
+        },
+        "selection_metrics": {
+          "$ref": "#/$defs/SelectionMetrics"
+        },
+        "selection_signals": {
+          "$ref": "#/$defs/SelectionSignals"
+        },
+        "channels": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/Channel"
+          },
+          "description": "Canonical list of verified acquisition channels."
+        },
+        "primary_channels": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/Channel"
+          },
+          "description": "Primary acquisition channels (v1 candidate pool alias for channels)."
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

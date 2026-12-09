@@ -1,0 +1,232 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-claims-radar.local/schemas/claims.schema.json",
+  "title": "AI Claims Radar — Claims Schema (Layers 1 & 2)",
+  "description": "Canonical schema for Layer 1 (Claim / Viewpoint with deterministic verbatim exact_quote) and Layer 2 (Reasoning & Underlying Premises) of the 4-layer Claim Anatomy.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/Claim"
+    },
+    {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/Claim"
+      }
+    }
+  ],
+  "$defs": {
+    "SourceRef": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "source_id"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Foreign key referencing raw_sources.id."
+        },
+        "locator": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Section heading, paragraph offset, line range, or audio/video timestamp where exact_quote appears."
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https?://",
+          "description": "Optional direct deep-link URL to the specific section/timestamp."
+        }
+      }
+    },
+    "Claim": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "id",
+        "entity_id",
+        "claim_type",
+        "topic_tags",
+        "made_at",
+        "target_deadline",
+        "claim_summary_zh",
+        "claim_summary_en",
+        "exact_quote",
+        "source_refs",
+        "reasoning_summary_zh",
+        "reasoning_summary_en",
+        "reasoning_premises",
+        "certainty_tone",
+        "is_contrarian"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_.-]+$",
+          "description": "Unique canonical claim identifier (e.g., clm_dario_2025_03_coding_90pct)."
+        },
+        "entity_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Foreign key referencing entities.id for the claimant."
+        },
+        "claim_type": {
+          "type": "string",
+          "enum": [
+            "prediction",
+            "thesis",
+            "promise"
+          ],
+          "description": "prediction = falsifiable future forecast; thesis = structural worldview/argument; promise = concrete product/safety/governance commitment by a lab or leader."
+        },
+        "topic_tags": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Normalized domain tags (e.g., agi_timeline, coding_automation, scaling_laws, open_vs_closed, reasoning_models, agents, compute_infra, robotics, business_model, ai_safety, us_cn_competition)."
+        },
+        "made_at": {
+          "type": "string",
+          "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$",
+          "description": "Date the claim was publicly stated (ISO YYYY-MM-DD, or YYYY-MM if exact day unavailable)."
+        },
+        "target_deadline": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Explicit or inferred verification deadline (e.g., '2025-09-30', '2026', '2026-2027', 'ongoing', or null for timeless theses)."
+        },
+        "claim_summary_zh": {
+          "type": "string",
+          "minLength": 5,
+          "description": "[Layer 1] Concise, neutral Chinese summary of the claim."
+        },
+        "claim_summary_en": {
+          "type": "string",
+          "minLength": 5,
+          "description": "[Layer 1] Concise, neutral English summary of the claim."
+        },
+        "exact_quote": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 1500,
+          "description": "[Layer 1] Short Fair-Use verbatim excerpt in the original language. Anti-hallucination gate requires 100% verbatim (or whitespace-normalized) substring match in the referenced raw_sources.raw_text_path."
+        },
+        "source_refs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/SourceRef"
+          },
+          "description": "[Layer 1] One or more raw source references backing this canonical claim (cross-source dedup merges duplicate statements here)."
+        },
+        "reasoning_summary_zh": {
+          "type": "string",
+          "minLength": 5,
+          "description": "[Layer 2] Chinese synthesis of WHY the speaker held this viewpoint — the logic chain and causal mechanism."
+        },
+        "reasoning_summary_en": {
+          "type": "string",
+          "minLength": 5,
+          "description": "[Layer 2] English synthesis of WHY the speaker held this viewpoint — the logic chain and causal mechanism."
+        },
+        "reasoning_premises": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 3
+          },
+          "description": "[Layer 2] Explicit itemized premises, assumptions, or boundary conditions supporting the claim."
+        },
+        "certainty_tone": {
+          "type": "string",
+          "enum": [
+            "definitive",
+            "high_confidence",
+            "high",
+            "confident",
+            "assertive",
+            "strong",
+            "probabilistic",
+            "moderate",
+            "medium",
+            "conditional",
+            "hedged",
+            "cautious",
+            "speculative",
+            "low",
+            "aspirational",
+            "rhetorical"
+          ],
+          "description": "[Layer 2] Epistemic certainty expressed by the speaker (canonical values: definitive, high_confidence, probabilistic, conditional, hedged, speculative, aspirational)."
+        },
+        "is_contrarian": {
+          "type": "boolean",
+          "description": "[Layer 2] True if the claim meaningfully diverged from prevailing industry consensus at made_at."
+        },
+        "dedup_group_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Optional cross-source deduplication cluster identifier."
+        },
+        "supersedes_claim_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Optional prior claim_id if this statement explicitly updates or reverses an earlier claim by the same entity."
+        },
+        "quantitative_target": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "properties": {
+            "metric": {
+              "type": "string"
+            },
+            "comparator": {
+              "type": "string",
+              "enum": [
+                ">=",
+                ">",
+                "=",
+                "<=",
+                "<",
+                "range",
+                "qualitative"
+              ]
+            },
+            "value": {
+              "type": [
+                "number",
+                "string"
+              ]
+            },
+            "unit": {
+              "type": "string"
+            }
+          }
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

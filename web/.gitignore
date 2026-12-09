@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+src/generated
+public/api
+public/llms.txt
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
