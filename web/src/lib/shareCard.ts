@@ -1,6 +1,7 @@
 "use client";
 
 import { getEntityAvatar, getLogoPlateColor } from "./avatarMap";
+import { withBasePath } from "./basePath";
 import {
   SAMPLE_TIER_VISUALS,
   editorialAccuracyInk,
@@ -85,7 +86,7 @@ function loadImage(src: string): Promise<HTMLImageElement | null> {
       window.clearTimeout(timer);
       resolve(null);
     };
-    img.src = src;
+    img.src = withBasePath(src);
   });
 }
 

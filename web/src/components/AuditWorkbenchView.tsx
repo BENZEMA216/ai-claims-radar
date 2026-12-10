@@ -3,6 +3,7 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { AUDIT_SAMPLE_50_IDS } from "@/lib/auditSample50";
+import { withBasePath } from "@/lib/basePath";
 import { EntityAvatar } from "./EntityAvatar";
 import { useLanguage, withLang } from "./LanguageProvider";
 import { RecallAuditPanel } from "./RecallAuditPanel";
@@ -1149,7 +1150,7 @@ export function AuditWorkbenchView({
               </div>
               {calibrationV4R7.available && (
                 <a
-                  href="/api/calibration_v4_r7.json"
+                  href={withBasePath("/api/calibration_v4_r7.json")}
                   target="_blank"
                   rel="noreferrer"
                   className="border border-hairlineStrong bg-canvas px-2 py-1 font-mono text-[10px] text-ink hover:border-ink"
@@ -1158,7 +1159,7 @@ export function AuditWorkbenchView({
                 </a>
               )}
               <a
-                href="/api/calibration_v3_1.json"
+                href={withBasePath("/api/calibration_v3_1.json")}
                 target="_blank"
                 rel="noreferrer"
                 className="border border-hairlineStrong bg-canvas px-2 py-1 font-mono text-[10px] text-ink hover:border-ink hover:text-ink"
@@ -1166,7 +1167,7 @@ export function AuditWorkbenchView({
                 v3.1.json ↗
               </a>
               <a
-                href="/api/calibration_v3.json"
+                href={withBasePath("/api/calibration_v3.json")}
                 target="_blank"
                 rel="noreferrer"
                 className="border border-hairline bg-canvas px-2 py-1 font-mono text-[10px] text-inkMuted hover:border-ink hover:text-ink"
@@ -1223,7 +1224,7 @@ export function AuditWorkbenchView({
                 ))}
               </div>
               <a
-                href="/api/calibration_v2.json"
+                href={withBasePath("/api/calibration_v2.json")}
                 target="_blank"
                 rel="noreferrer"
                 className="border border-hairlineStrong bg-canvas px-2.5 py-1 font-mono text-[10.5px] text-ink hover:border-ink hover:text-ink"

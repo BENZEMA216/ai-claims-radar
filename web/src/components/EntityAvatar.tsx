@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from "react";
 import { useLanguage } from "./LanguageProvider";
 import { getEntityAvatar, getLogoPlateColor } from "@/lib/avatarMap";
+import { withBasePath } from "@/lib/basePath";
 import { formatEntityDisplayName } from "@/lib/format";
 import { getEntityMonogram } from "@/lib/powerIndex";
 import type { Entity } from "@/lib/types";
@@ -62,7 +63,7 @@ export function EntityAvatar({
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={avatar.src}
+            src={withBasePath(avatar.src)}
             alt={formatEntityDisplayName(entity, lang)}
             width={size}
             height={size}

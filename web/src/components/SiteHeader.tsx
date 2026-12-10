@@ -38,7 +38,7 @@ export function SiteHeader({ metadata: _metadata }: SiteHeaderProps) {
             {navItems.map((item) => {
               const isActive =
                 item.href === "/"
-                  ? pathname === "/"
+                  ? pathname === "/" || pathname === ""
                   : pathname.startsWith(item.href);
               return (
                 <Link

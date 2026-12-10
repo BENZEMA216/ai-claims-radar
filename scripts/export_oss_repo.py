@@ -18,7 +18,8 @@ Runs an automated 10-point Post-Export Security & Two-Zone Firewall Audit before
 
 Usage:
   python3 scripts/export_oss_repo.py
-  python3 scripts/export_oss_repo.py --target ../ai-claims-radar-oss --init-git
+  python3 scripts/export_oss_repo.py --target ../ai-claims-radar-oss --require-charts
+  python3 scripts/export_oss_repo.py --update-existing --require-charts --require-pages --commit-message "Add GitHub Pages static deployment"
 """
 
 from __future__ import annotations
@@ -241,7 +242,11 @@ def _walk_forbidden_keys(obj: object, path: str = "") -> List[str]:
     return hits
 
 
-def audit_oss_export(target_dir: Path, require_charts: bool = False) -> Tuple[bool, List[str], Dict[str, object]]:
+def audit_oss_export(
+    target_dir: Path,
+    require_charts: bool = False,
+    require_pages: bool = False,
+) -> Tuple[bool, List[str], Dict[str, object]]:
     violations: List[str] = []
     file_count = 0
     total_bytes = 0
@@ -253,6 +258,10 @@ def audit_oss_export(target_dir: Path, require_charts: bool = False) -> Tuple[bo
         violations.append("FORBIDDEN: datasets/ directory exists in OSS export")
     if (target_dir / "poc").exists():
         violations.append("FORBIDDEN: poc/ directory exists in OSS export")
+    if (target_dir / "insights" / "social").exists():
+        violations.append("FORBIDDEN: insights/social/ internal copy drafts exist in OSS export")
+    if (target_dir / "web" / "out").exists():
+        violations.append("FORBIDDEN: web/out/ generated static build exists in OSS export")
 
     text_exts = {".json", ".md", ".txt", ".py", ".mjs", ".js", ".ts", ".tsx", ".css", ".yml", ".yaml", ".svg", ""}
     doc_check_paths = {
@@ -309,11 +318,21 @@ def audit_oss_export(target_dir: Path, require_charts: bool = False) -> Tuple[bo
     if require_charts and png_count < 14:
         violations.append(f"Expected 14 rendered PNG cards in insights/charts/, found {png_count}")
 
+    has_pages_workflow = (target_dir / ".github" / "workflows" / "deploy-pages.yml").is_file()
+    has_nojekyll = (target_dir / "web" / "public" / ".nojekyll").is_file()
+    if require_pages:
+        if not has_pages_workflow:
+            violations.append("Missing required .github/workflows/deploy-pages.yml")
+        if not has_nojekyll:
+            violations.append("Missing required web/public/.nojekyll")
+
     stats = {
         "target_dir": str(target_dir),
         "file_count": file_count,
         "total_size_mb": round(total_bytes / (1024 * 1024), 2),
         "chart_png_count": png_count,
+        "has_pages_workflow": has_pages_workflow,
+        "has_nojekyll": has_nojekyll,
         "violation_count": len(violations),
     }
     return len(violations) == 0, violations, stats
@@ -323,12 +342,26 @@ def export_oss_repo(
     src_root: Path,
     target_dir: Path,
     init_git: bool = True,
+    update_existing: bool = False,
+    commit_message: str = "",
     require_charts: bool = False,
+    require_pages: bool = False,
 ) -> Dict[str, object]:
-    # Clean target working tree while never preserving old private git history
-    if target_dir.exists():
-        shutil.rmtree(target_dir)
-    target_dir.mkdir(parents=True, exist_ok=True)
+    if update_existing:
+        if not (target_dir / ".git").is_dir():
+            raise RuntimeError(f"--update-existing requires an existing git repo at {target_dir}")
+        for child in list(target_dir.iterdir()):
+            if child.name == ".git":
+                continue
+            if child.is_dir() and not child.is_symlink():
+                shutil.rmtree(child)
+            else:
+                child.unlink()
+    else:
+        # Clean target working tree while never preserving old private git history
+        if target_dir.exists():
+            shutil.rmtree(target_dir)
+        target_dir.mkdir(parents=True, exist_ok=True)
 
     # 1. Root docs & OSS .gitignore
     for fname in PUBLIC_ROOT_FILES:
@@ -338,10 +371,13 @@ def export_oss_repo(
         _copy_file(src, target_dir / fname)
     (target_dir / ".gitignore").write_text(OSS_GITIGNORE, encoding="utf-8")
 
-    # 2. OSS GitHub Actions CI workflow
-    ci_path = target_dir / ".github" / "workflows" / "ci-validate.yml"
-    ci_path.parent.mkdir(parents=True, exist_ok=True)
-    ci_path.write_text(OSS_CI_WORKFLOW, encoding="utf-8")
+    # 2. OSS GitHub Actions workflows (CI validation + GitHub Pages deployment)
+    wf_dir = target_dir / ".github" / "workflows"
+    wf_dir.mkdir(parents=True, exist_ok=True)
+    (wf_dir / "ci-validate.yml").write_text(OSS_CI_WORKFLOW, encoding="utf-8")
+    deploy_pages_src = src_root / ".github" / "workflows" / "deploy-pages.yml"
+    if deploy_pages_src.exists():
+        _copy_file(deploy_pages_src, wf_dir / "deploy-pages.yml")
 
     # 3. public_bundle/ (all 16 public files)
     pb_src = src_root / "public_bundle"
@@ -383,43 +419,64 @@ def export_oss_repo(
         raise RuntimeError(f"Missing required OSS validation test: {oss_test}")
     _copy_file(oss_test, target_dir / "tests" / "test_public_dataset.py")
 
-    # 10. insights/ (insights_data.json + charts/*.png + renderer if placed here)
-    ins_src = src_root / "insights"
-    if ins_src.exists():
-        for p in sorted(ins_src.rglob("*")):
-            if p.is_file() and p.name != ".DS_Store":
-                rel = p.relative_to(ins_src)
-                _copy_file(p, target_dir / "insights" / rel)
+    # 10. insights/ (strict allowlist: insights_data.json + charts/*.png; never internal social drafts)
+    ins_data = src_root / "insights" / "insights_data.json"
+    if ins_data.exists():
+        _copy_file(ins_data, target_dir / "insights" / "insights_data.json")
+    ins_charts = src_root / "insights" / "charts"
+    if ins_charts.exists():
+        for p in sorted(ins_charts.glob("*.png")):
+            if p.is_file():
+                _copy_file(p, target_dir / "insights" / "charts" / p.name)
 
-    # 11. web/ (source + public/api + public/avatars + public/llms.txt; excludes node_modules & .next)
+    # 11. web/ (source + public/avatars + public/.nojekyll; excludes node_modules, .next, out, generated)
     _copy_web_tree(src_root / "web", target_dir / "web")
 
     # 12. Hard Post-Export Security & Two-Zone Firewall Audit
-    passed, violations, stats = audit_oss_export(target_dir, require_charts=require_charts)
+    passed, violations, stats = audit_oss_export(
+        target_dir,
+        require_charts=require_charts,
+        require_pages=require_pages,
+    )
     if not passed:
         raise RuntimeError(
             f"OSS EXPORT FIREWALL AUDIT FAILED ({len(violations)} violations):\n"
             + "\n".join(f"  - {v}" for v in violations[:25])
         )
 
-    # 13. Initialize fresh orphan Git repository on `main` (NO push!)
+    # 13. Git commit handling (fresh orphan `main` OR incremental commit on existing history; NEVER pushes!)
     if init_git:
-        subprocess.run(["git", "init", "-b", "main"], cwd=target_dir, check=True, capture_output=True)
-        subprocess.run(["git", "add", "."], cwd=target_dir, check=True, capture_output=True)
-        subprocess.run(
-            [
-                "git",
-                "commit",
-                "-m",
-                "Initial public open-source release: AI Claims Radar (815 verified claims, 177 entities, Dual 100% Recall)",
-            ],
-            cwd=target_dir,
-            check=True,
-            capture_output=True,
-        )
+        if update_existing:
+            subprocess.run(["git", "add", "-A"], cwd=target_dir, check=True, capture_output=True)
+            diff_status = subprocess.run(
+                ["git", "status", "--porcelain"], cwd=target_dir, check=True, capture_output=True, text=True
+            ).stdout.strip()
+            if diff_status:
+                msg = commit_message or "Sync public OSS release artifacts"
+                subprocess.run(["git", "commit", "-m", msg], cwd=target_dir, check=True, capture_output=True)
+                stats["git_committed"] = True
+            else:
+                stats["git_committed"] = False
+            stats["git_mode"] = "incremental"
+        else:
+            subprocess.run(["git", "init", "-b", "main"], cwd=target_dir, check=True, capture_output=True)
+            subprocess.run(["git", "add", "."], cwd=target_dir, check=True, capture_output=True)
+            msg = (
+                commit_message
+                or "Initial public open-source release: AI Claims Radar (815 verified claims, 177 entities, Dual 100% Recall)"
+            )
+            subprocess.run(["git", "commit", "-m", msg], cwd=target_dir, check=True, capture_output=True)
+            stats["git_committed"] = True
+            stats["git_mode"] = "orphan"
+        head_sha = subprocess.run(
+            ["git", "rev-parse", "--short", "HEAD"], cwd=target_dir, check=True, capture_output=True, text=True
+        ).stdout.strip()
+        stats["git_head"] = head_sha
         stats["git_initialized"] = True
     else:
         stats["git_initialized"] = False
+        stats["git_committed"] = False
+        stats["git_mode"] = "none"
 
     return stats
 
@@ -427,11 +484,22 @@ def export_oss_repo(
 def main() -> int:
     parser = argparse.ArgumentParser(description="Stage a clean firewall-audited OSS export of AI Claims Radar.")
     parser.add_argument("--target", default=str(DEFAULT_TARGET), help="Target directory for clean OSS repo")
-    parser.add_argument("--no-git", action="store_true", help="Skip initializing orphan git repo")
+    parser.add_argument("--no-git", action="store_true", help="Skip git init / git commit")
+    parser.add_argument(
+        "--update-existing",
+        action="store_true",
+        help="Sync into an existing OSS git repo preserving .git/, remotes, and commit history (incremental commit)",
+    )
+    parser.add_argument("--commit-message", default="", help="Custom git commit message")
     parser.add_argument(
         "--require-charts",
         action="store_true",
         help="Fail export unless all 14 rendered PNG cards exist in insights/charts/",
+    )
+    parser.add_argument(
+        "--require-pages",
+        action="store_true",
+        help="Fail export unless .github/workflows/deploy-pages.yml and web/public/.nojekyll exist",
     )
     args = parser.parse_args()
 
@@ -440,7 +508,10 @@ def main() -> int:
             src_root=REPO_ROOT,
             target_dir=Path(args.target),
             init_git=not args.no_git,
+            update_existing=args.update_existing,
+            commit_message=args.commit_message,
             require_charts=args.require_charts,
+            require_pages=args.require_pages,
         )
     except Exception as exc:
         print(f"[FAIL] export_oss_repo: {exc}", file=sys.stderr)

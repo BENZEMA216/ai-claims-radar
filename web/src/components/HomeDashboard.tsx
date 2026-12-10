@@ -4,6 +4,7 @@ import React, { useMemo, useState } from "react";
 import { useLanguage } from "./LanguageProvider";
 import { QuadrantChart, type HomeRegionFilter } from "./QuadrantChart";
 import { exportQuadrantCardPng } from "@/lib/shareCard";
+import { BASE_PATH } from "@/lib/basePath";
 import {
   CORE_SAMPLE_THRESHOLD,
   MID_SAMPLE_THRESHOLD,
@@ -130,10 +131,11 @@ export function HomeDashboard({
     const origin =
       typeof window !== "undefined"
         ? window.location.origin
-        : "https://ai-claims-radar.local";
+        : "https://benzema216.github.io";
+    const base = `${origin}${BASE_PATH}`;
     const promptText = isZh
-      ? `请阅读 ${origin}/llms.txt，并拉取 ${origin}/api/scorecards.json、${origin}/api/claims.json 与 ${origin}/api/verifications.json。基于四层核验结构（01 观点与一手原文、02 论据与底层前提、03 2026-12 客观事实、04 论点与事实的差距），审计【填写任意 AI 领袖或实验室，如 梁文锋 / 达里奥 / 奥特曼 / 李彦宏】在 2022–2026 年间的严格准确率、方向准确率、时间表偏差及立场反转记录。`
-      : `Read ${origin}/llms.txt along with ${origin}/api/scorecards.json, ${origin}/api/claims.json, and ${origin}/api/verifications.json. Audit [insert any AI leader or lab, e.g., Dario Amodei / Liang Wenfeng / Sam Altman / Robin Li] across 2022–2026 using the 4-layer anatomy (01 Verbatim Claim, 02 Premises, 03 Dated Fact, 04 Gap Analysis) and report their strict vs. directional accuracy, timing slips, and public stance reversals.`;
+      ? `请阅读 ${base}/llms.txt，并拉取 ${base}/api/scorecards.json、${base}/api/claims.json 与 ${base}/api/verifications.json。基于四层核验结构（01 观点与一手原文、02 论据与底层前提、03 2026-12 客观事实、04 论点与事实的差距），审计【填写任意 AI 领袖或实验室，如 梁文锋 / 达里奥 / 奥特曼 / 李彦宏】在 2022–2026 年间的严格准确率、方向准确率、时间表偏差及立场反转记录。`
+      : `Read ${base}/llms.txt along with ${base}/api/scorecards.json, ${base}/api/claims.json, and ${base}/api/verifications.json. Audit [insert any AI leader or lab, e.g., Dario Amodei / Liang Wenfeng / Sam Altman / Robin Li] across 2022–2026 using the 4-layer anatomy (01 Verbatim Claim, 02 Premises, 03 Dated Fact, 04 Gap Analysis) and report their strict vs. directional accuracy, timing slips, and public stance reversals.`;
 
     try {
       await navigator.clipboard.writeText(promptText);

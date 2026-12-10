@@ -4,6 +4,7 @@ import React, { useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { EntityAvatar } from "./EntityAvatar";
 import { useLanguage, withLang } from "./LanguageProvider";
+import { withBasePath } from "@/lib/basePath";
 import { VerdictBadge } from "./VerdictBadge";
 import { cleanEnglishText, formatEntityDisplayName } from "@/lib/format";
 import { formatRegion } from "@/lib/i18n";
@@ -421,7 +422,7 @@ export function RecallAuditPanel({
               </>
             )}
             <a
-              href="/api/recall_benchmark.json"
+              href={withBasePath("/api/recall_benchmark.json")}
               target="_blank"
               rel="noreferrer"
               className="border border-hairlineStrong bg-panel px-2.5 py-1 font-mono text-[10.5px] text-ink hover:border-ink hover:text-ink"

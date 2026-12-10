@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { BrandLogo } from "./BrandLogo";
 import { useLanguage, withLang } from "./LanguageProvider";
+import { withBasePath } from "@/lib/basePath";
 import type { DatasetMetadata } from "@/lib/types";
 
 interface SiteFooterProps {
@@ -58,7 +59,7 @@ export function SiteFooter({ metadata }: SiteFooterProps) {
             {isZh ? "方法论与覆盖账本" : "Methodology"}
           </Link>
           <a
-            href="/llms.txt"
+            href={withBasePath("/llms.txt")}
             target="_blank"
             rel="noreferrer"
             className="font-mono text-[10.5px] transition-colors hover:text-ink"
@@ -66,7 +67,7 @@ export function SiteFooter({ metadata }: SiteFooterProps) {
             /llms.txt
           </a>
           <a
-            href="/api/claims.json"
+            href={withBasePath("/api/claims.json")}
             target="_blank"
             rel="noreferrer"
             className="hidden font-mono text-[10.5px] transition-colors hover:text-ink md:inline"

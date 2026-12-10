@@ -12,6 +12,7 @@ import { LanguageProvider } from "@/components/LanguageProvider";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { getMetadata } from "@/lib/data";
+import { withBasePath } from "@/lib/basePath";
 
 const _layoutMeta = getMetadata();
 
@@ -20,11 +21,17 @@ export const metadata: Metadata = {
   description: `Evidence-first intelligence tracker verifying public AI predictions, structural theses, and safety commitments across ${_layoutMeta.total_persons} US & China AI leaders and ${_layoutMeta.total_official_labs} frontier labs.`,
   icons: {
     icon: [
-      { url: "/favicon.svg", type: "image/svg+xml" },
-      { url: "/logo-512.png", sizes: "512x512", type: "image/png" },
+      { url: withBasePath("/favicon.svg"), type: "image/svg+xml" },
+      { url: withBasePath("/logo-512.png"), sizes: "512x512", type: "image/png" },
     ],
-    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
-    shortcut: ["/favicon.svg"],
+    apple: [
+      {
+        url: withBasePath("/apple-touch-icon.png"),
+        sizes: "180x180",
+        type: "image/png",
+      },
+    ],
+    shortcut: [withBasePath("/favicon.svg")],
   },
 };
 

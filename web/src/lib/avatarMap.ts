@@ -1,4 +1,5 @@
 import rawAvatars from "./avatars.json";
+import { withBasePath } from "./basePath";
 
 export interface AvatarEntry {
   src: string;
@@ -14,7 +15,10 @@ const AVATAR_MAP: Record<string, AvatarEntry> = rawAvatars as Record<
 export function getEntityAvatar(entityId: string): AvatarEntry | null {
   const entry = AVATAR_MAP[entityId];
   if (!entry || !entry.src) return null;
-  return entry;
+  return {
+    ...entry,
+    src: withBasePath(entry.src),
+  };
 }
 
 /**

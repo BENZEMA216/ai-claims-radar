@@ -137,12 +137,15 @@ def test_two_zone_firewall_and_oss_hygiene():
         img_path = REPO_ROOT / rel_img
         assert img_path.exists() and img_path.stat().st_size > 1000, f"Broken README image link: {rel_img}"
 
-    # 4. If running inside the staged OSS repo or GitHub Actions CI, assert ZERO private artifacts exist anywhere
+    # 4. If running inside the staged OSS repo or GitHub Actions CI, assert ZERO private artifacts & Pages config
     if REPO_ROOT.name.endswith("-oss") or os.environ.get("GITHUB_ACTIONS") == "true":
         assert not (REPO_ROOT / "archive").exists()
+        assert not (REPO_ROOT / "insights" / "social").exists()
         assert [p for p in REPO_ROOT.rglob("raw_sources*.json") if not p.name.endswith(".schema.json")] == []
         assert list(REPO_ROOT.rglob("*.sqlite3")) == []
         assert list(REPO_ROOT.rglob(".env*")) == []
+        assert (REPO_ROOT / ".github" / "workflows" / "deploy-pages.yml").is_file()
+        assert (REPO_ROOT / "web" / "public" / ".nojekyll").is_file()
 
 
 def test_insights_data_reproducible_and_consistent():

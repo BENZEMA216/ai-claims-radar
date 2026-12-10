@@ -3,6 +3,7 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { getEntityAvatar, getLogoPlateColor } from "@/lib/avatarMap";
+import { withBasePath } from "@/lib/basePath";
 import {
   formatEntityDisplayName,
   formatEntityOrg,
@@ -1667,7 +1668,7 @@ export function QuadrantChart({
                       {/* Clipped Circular Portrait / Logo */}
                       {hasAvatar && avatar ? (
                         <image
-                          href={avatar.src}
+                          href={withBasePath(avatar.src)}
                           x={node.cx - innerR}
                           y={node.cy - innerR}
                           width={innerR * 2}

@@ -4,6 +4,7 @@ import React, { useMemo, useState } from "react";
 import Link from "next/link";
 import { EntityAvatar } from "./EntityAvatar";
 import { useLanguage, withLang } from "./LanguageProvider";
+import { withBasePath } from "@/lib/basePath";
 import { formatEntityDisplayName } from "@/lib/format";
 import { VERDICT_META, formatRegion } from "@/lib/i18n";
 import type {
@@ -234,7 +235,7 @@ export function MethodologyView({
 
           <div className="flex flex-wrap items-center gap-2">
             <a
-              href="/api/coverage_ledger.json"
+              href={withBasePath("/api/coverage_ledger.json")}
               target="_blank"
               rel="noreferrer"
               className="border border-hairlineStrong bg-canvas px-3 py-1.5 font-mono text-[11px] text-ink transition-colors hover:border-ink hover:text-ink"
@@ -331,7 +332,7 @@ export function MethodologyView({
                     }) →`}
               </Link>
               <a
-                href="/api/recall_benchmark.json"
+                href={withBasePath("/api/recall_benchmark.json")}
                 target="_blank"
                 rel="noreferrer"
                 className="border border-hairline bg-canvas px-2.5 py-1.5 font-mono text-[10px] text-inkMuted hover:border-ink hover:text-ink"
@@ -436,7 +437,7 @@ export function MethodologyView({
               <div className="mt-2.5 flex flex-wrap items-center gap-3 font-mono text-[10px] text-inkDim">
                 {calibrationV4R7.available && (
                   <a
-                    href="/api/calibration_v4_r7.json"
+                    href={withBasePath("/api/calibration_v4_r7.json")}
                     target="_blank"
                     rel="noreferrer"
                     className="text-ink hover:text-ink"
@@ -445,7 +446,7 @@ export function MethodologyView({
                   </a>
                 )}
                 <a
-                  href="/api/calibration_v3_1.json"
+                  href={withBasePath("/api/calibration_v3_1.json")}
                   target="_blank"
                   rel="noreferrer"
                   className="hover:text-ink"
@@ -453,7 +454,7 @@ export function MethodologyView({
                   /api/calibration_v3_1.json ↗
                 </a>
                 <a
-                  href="/api/calibration_v3.json"
+                  href={withBasePath("/api/calibration_v3.json")}
                   target="_blank"
                   rel="noreferrer"
                   className="hover:text-ink"
@@ -461,7 +462,7 @@ export function MethodologyView({
                   /api/calibration_v3.json ↗
                 </a>
                 <a
-                  href="/api/calibration_v2.json"
+                  href={withBasePath("/api/calibration_v2.json")}
                   target="_blank"
                   rel="noreferrer"
                   className="hover:text-ink"
@@ -711,7 +712,7 @@ export function MethodologyView({
                 </span>
               </div>
               <a
-                href="/api/calibration_v4_r7.json"
+                href={withBasePath("/api/calibration_v4_r7.json")}
                 target="_blank"
                 rel="noreferrer"
                 className="shrink-0 font-mono text-[10px] text-ink hover:text-ink"

@@ -4,12 +4,15 @@
 >
 > **谁在 AI 时代真正说对了？** 一个中英双语、证据优先的开源基准数据库，逐字核验 2022–2026 年间 **177 位中美及全球 AI 领袖与前沿实验室**的 **815 条公开预言、技术论断与承诺**。
 
+[![Live Interactive Site](https://img.shields.io/badge/Live_Site-GitHub_Pages-1F6A4A?style=flat-square&logo=github)](https://benzema216.github.io/ai-claims-radar/)
 ![Claims](https://img.shields.io/badge/Verbatim_Claims-815-1F6A4A?style=flat-square)
 ![Entities](https://img.shields.io/badge/Active_Entities-177_(42_Qualified)-2E5A88?style=flat-square)
 ![Dual Recall](https://img.shields.io/badge/Dual_Recall-100.0%25_(100%2F100_Iconic_+_49%2F49_Docs)-1F6A4A?style=flat-square)
 ![Human Precision](https://img.shields.io/badge/Blind_Audit_Precision-83.0%25_(Round_3)-686259?style=flat-square)
 ![Code License](https://img.shields.io/badge/Code-MIT-blue?style=flat-square)
 ![Data License](https://img.shields.io/badge/Data-CC_BY_4.0-orange?style=flat-square)
+
+**Live Interactive Explorer · 在线交互网站**: **[https://benzema216.github.io/ai-claims-radar/](https://benzema216.github.io/ai-claims-radar/)** (English) · **[中文版 (`?lang=zh`)](https://benzema216.github.io/ai-claims-radar/?lang=zh)** · **[`llms.txt`](https://benzema216.github.io/ai-claims-radar/llms.txt)** · **[JSON API (`claims.json`)](https://benzema216.github.io/ai-claims-radar/api/claims.json)**
 
 ---
 
@@ -102,7 +105,9 @@ scorecards = json.loads(open("public_bundle/scorecards.json", encoding="utf-8").
 print(f"Loaded {len(claims)} verbatim claims across {len(scorecards)} scored AI entities.")
 ```
 
-### 2. Run the Interactive Web App (`web/`)
+### 2. Explore Online or Run the Interactive Web App (`web/`)
+- **Live Site (GitHub Pages)**: **[https://benzema216.github.io/ai-claims-radar/](https://benzema216.github.io/ai-claims-radar/)** (EN) | **[https://benzema216.github.io/ai-claims-radar/?lang=zh](https://benzema216.github.io/ai-claims-radar/?lang=zh)** (中文)
+
 ```bash
 cd web
 npm install
@@ -111,8 +116,8 @@ npm run dev
 ```
 
 ### 3. AI-Agent / LLM Consumption
-- Agent index: [`public_bundle/llms.txt`](public_bundle/llms.txt) (also served at `/llms.txt`)
-- Static JSON APIs served under `/api/*.json`: `claims.json`, `verifications.json`, `scorecards.json`, `entities.json`, `official_blogs.json`, `recall_benchmark.json`, `coverage_ledger.json`, `calibration_v4_r7.json`, `metadata.json`.
+- Agent index: [`public_bundle/llms.txt`](public_bundle/llms.txt) (live at [`https://benzema216.github.io/ai-claims-radar/llms.txt`](https://benzema216.github.io/ai-claims-radar/llms.txt))
+- Static JSON APIs served under `/api/*.json` (live at `https://benzema216.github.io/ai-claims-radar/api/*.json`): `claims.json`, `verifications.json`, `scorecards.json`, `entities.json`, `official_blogs.json`, `recall_benchmark.json`, `coverage_ledger.json`, `calibration_v4_r7.json`, `metadata.json`.
 
 ---
 
